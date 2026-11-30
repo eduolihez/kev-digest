@@ -4,7 +4,7 @@
  "generatedAt": "2026-11-28T01:05Z",
  "catalogVersion": "2026.11.27",
  "dateReleased": "2026-11-27T18:03:12.5733Z",
- "lastUpdated": "2026-11-29",
+ "lastUpdated": "2026-11-30",
  "totalTracked": 1808,
  "newToday": 0,
  "recentAdditions": [
@@ -893,21 +893,6 @@
    "cvssVersion": "3.1",
    "epss": 0.0058,
    "epssPercentile": 0.46551
-  },
-  {
-   "cveID": "CVE-2026-21589",
-   "vendorProject": "Atlassian",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability",
-   "dateAdded": "2026-10-15",
-   "dueDate": "2026-10-18",
-   "shortDescription": "Multiple Atlassian products (Bitbucket Data Center ,Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center, Crowd Data Center, Crucible and Fisheye) contain a files or directories accessible to external parties vulnerability which could allow an unauthenticated attacker to access specific files within the web application root directory in affected versions.",
-   "knownRansomware": false,
-   "cvss": 7.5,
-   "cvssSeverity": "High",
-   "cvssVersion": "3.1",
-   "epss": 0.02777,
-   "epssPercentile": 0.86118
   }
  ],
  "ransomwareTracked": 362,
@@ -916,27 +901,27 @@
   {
    "cveID": "CVE-2026-120705",
    "dueDate": "2026-11-30",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-129243",
    "dueDate": "2026-11-30",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-136716",
    "dueDate": "2026-11-30",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-115731",
    "dueDate": "2026-12-01",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-40217",
    "dueDate": "2026-12-02",
-   "diasRestantes": 3
+   "diasRestantes": 2
   }
  ]
 }
