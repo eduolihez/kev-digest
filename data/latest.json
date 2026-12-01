@@ -1,13 +1,40 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-11-28T01:05Z",
- "catalogVersion": "2026.11.27",
- "dateReleased": "2026-11-27T18:03:12.5733Z",
- "lastUpdated": "2026-11-30",
- "totalTracked": 1808,
- "newToday": 0,
+ "generatedAt": "2026-12-01T05:30Z",
+ "catalogVersion": "2026.11.30",
+ "dateReleased": "2026-11-30T19:44:39.2733Z",
+ "lastUpdated": "2026-12-01",
+ "totalTracked": 1810,
+ "newToday": 2,
  "recentAdditions": [
+  {
+   "cveID": "CVE-2026-125160",
+   "vendorProject": "TYPO3",
+   "product": "TYPO3 CMS",
+   "vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability",
+   "dateAdded": "2026-11-30",
+   "dueDate": "2026-12-14",
+   "shortDescription": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+   "knownRansomware": false,
+   "epss": 0.00524,
+   "epssPercentile": 0.37827
+  },
+  {
+   "cveID": "CVE-2026-61500",
+   "vendorProject": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "vulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "dateAdded": "2026-11-30",
+   "dueDate": "2026-12-03",
+   "shortDescription": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.02274,
+   "epssPercentile": 0.8382
+  },
   {
    "cveID": "CVE-2026-120705",
    "vendorProject": "OSGeo",
@@ -863,64 +890,24 @@
    "cvssVersion": "3.1",
    "epss": 0.00135,
    "epssPercentile": 0.02673
-  },
-  {
-   "cveID": "CVE-2026-102764",
-   "vendorProject": "BeyondTrust",
-   "product": "Remote Support",
-   "vulnerabilityName": "BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability",
-   "dateAdded": "2026-10-16",
-   "dueDate": "2026-10-19",
-   "shortDescription": "BeyondTrust Remote Support contains an authentication bypass by spoofing vulnerability that could allow a remote attacker to perform file operations on the appliance.",
-   "knownRansomware": false,
-   "cvss": 9.8,
-   "cvssSeverity": "Critical",
-   "cvssVersion": "3.1",
-   "epss": 0.00601,
-   "epssPercentile": 0.47647
-  },
-  {
-   "cveID": "CVE-2025-61624",
-   "vendorProject": "Fortinet",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Fortinet Multiple Products Path Traversal Vulnerability",
-   "dateAdded": "2026-10-16",
-   "dueDate": "2026-10-19",
-   "shortDescription": "FortiOS, FortiPAM, FortiProxy, and FortiSwitchManager contain a path traversal vulnerability that may allow an authenticated attacker with admin profile and at least read-write permissions to write or delete arbitrary files via specific CLI commands.",
-   "knownRansomware": false,
-   "cvss": 6.0,
-   "cvssSeverity": "Medium",
-   "cvssVersion": "3.1",
-   "epss": 0.0058,
-   "epssPercentile": 0.46551
   }
  ],
  "ransomwareTracked": 362,
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2026-120705",
-   "dueDate": "2026-11-30",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-129243",
-   "dueDate": "2026-11-30",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-136716",
-   "dueDate": "2026-11-30",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2026-115731",
    "dueDate": "2026-12-01",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-40217",
    "dueDate": "2026-12-02",
+   "diasRestantes": 1
+  },
+  {
+   "cveID": "CVE-2026-61500",
+   "dueDate": "2026-12-03",
    "diasRestantes": 2
   }
  ]
