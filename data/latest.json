@@ -1,13 +1,26 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-02T01:13Z",
- "catalogVersion": "2026.11.30",
- "dateReleased": "2026-11-30T19:44:39.2733Z",
- "lastUpdated": "2026-12-03",
- "totalTracked": 1810,
- "newToday": 0,
+ "generatedAt": "2026-12-04T03:54Z",
+ "catalogVersion": "2026.12.03",
+ "dateReleased": "2026-12-03T17:50:29.3601Z",
+ "lastUpdated": "2026-12-04",
+ "totalTracked": 1811,
+ "newToday": 1,
  "recentAdditions": [
+  {
+   "cveID": "CVE-2026-87887",
+   "vendorProject": "Acronis",
+   "product": "Acronis Backup",
+   "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "dateAdded": "2026-12-03",
+   "dueDate": "2026-12-17",
+   "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+   "knownRansomware": false,
+   "cvss": 7.5,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.0"
+  },
   {
    "cveID": "CVE-2026-125160",
    "vendorProject": "TYPO3",
@@ -896,19 +909,14 @@
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2026-61500",
-   "dueDate": "2026-12-03",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2025-41450",
    "dueDate": "2026-12-09",
-   "diasRestantes": 6
+   "diasRestantes": 5
   },
   {
    "cveID": "CVE-2026-133311",
    "dueDate": "2026-12-09",
-   "diasRestantes": 6
+   "diasRestantes": 5
   }
  ]
 }
