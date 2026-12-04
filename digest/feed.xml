@@ -5,8 +5,29 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-04T03:54:10Z</updated>
+  <updated>2026-12-04T22:19:05Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-80326 · Ping Identity PingIDM</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-80326"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-80326/2026-12-04T22:19:05Z</id>
+    <updated>2026-12-04T22:19:05Z</updated>
+    <summary>Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-80325 · Ping Identity PingIDM</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-80325/2026-12-04T22:19:05Z</id>
+    <updated>2026-12-04T22:19:05Z</updated>
+    <summary>Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-139934 · Microsoft Azure API Management (APIM)</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-139934"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-139934/2026-12-04T22:19:05Z</id>
+    <updated>2026-12-04T22:19:05Z</updated>
+    <summary>Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-87887 · Acronis Acronis Backup</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-87887"/>
@@ -335,26 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-118527/2026-10-30T17:42:52Z</id>
     <updated>2026-10-30T17:42:52Z</updated>
     <summary>Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-111357 · Ivanti Connect Secure</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-111357"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-111357/2026-10-30T17:42:52Z</id>
-    <updated>2026-10-30T17:42:52Z</updated>
-    <summary>Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-97229 · GitLab Community Edition and Enterprise Edition</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-97229"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-97229/2026-10-30T00:36:36Z</id>
-    <updated>2026-10-30T00:36:36Z</updated>
-    <summary>GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-76418 · Cisco Secure Firewall ASA Software and Cisco Secure FTD Software</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-76418"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-76418/2026-10-30T00:36:36Z</id>
-    <updated>2026-10-30T00:36:36Z</updated>
-    <summary>Cisco Secure Firewall ASA Software and Cisco Secure FTD Software contains an unchecked return value to NULL pointer dereference vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition.</summary>
   </entry>
 </feed>

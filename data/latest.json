@@ -1,13 +1,58 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-04T03:54Z",
- "catalogVersion": "2026.12.03",
- "dateReleased": "2026-12-03T17:50:29.3601Z",
+ "generatedAt": "2026-12-04T22:19Z",
+ "catalogVersion": "2026.12.04",
+ "dateReleased": "2026-12-04T18:49:17.5459Z",
  "lastUpdated": "2026-12-04",
- "totalTracked": 1811,
- "newToday": 1,
+ "totalTracked": 1814,
+ "newToday": 4,
  "recentAdditions": [
+  {
+   "cveID": "CVE-2026-139934",
+   "vendorProject": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "dateAdded": "2026-12-04",
+   "dueDate": "2026-12-07",
+   "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.01499,
+   "epssPercentile": 0.75151
+  },
+  {
+   "cveID": "CVE-2026-80325",
+   "vendorProject": "Ping Identity",
+   "product": "PingIDM",
+   "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "dateAdded": "2026-12-04",
+   "dueDate": "2026-12-07",
+   "shortDescription": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+   "knownRansomware": false,
+   "cvss": 9.9,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.00697,
+   "epssPercentile": 0.54434
+  },
+  {
+   "cveID": "CVE-2026-80326",
+   "vendorProject": "Ping Identity",
+   "product": "PingIDM",
+   "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "dateAdded": "2026-12-04",
+   "dueDate": "2026-12-07",
+   "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+   "knownRansomware": false,
+   "cvss": 8.8,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1",
+   "epss": 0.00605,
+   "epssPercentile": 0.5041
+  },
   {
    "cveID": "CVE-2026-87887",
    "vendorProject": "Acronis",
@@ -908,6 +953,21 @@
  "ransomwareTracked": 362,
  "watchlistHits": [],
  "dueSoon": [
+  {
+   "cveID": "CVE-2026-139934",
+   "dueDate": "2026-12-07",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-80325",
+   "dueDate": "2026-12-07",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-80326",
+   "dueDate": "2026-12-07",
+   "diasRestantes": 3
+  },
   {
    "cveID": "CVE-2025-41450",
    "dueDate": "2026-12-09",
