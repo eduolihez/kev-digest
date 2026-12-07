@@ -5,8 +5,15 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-04T22:19:05Z</updated>
+  <updated>2026-12-07T22:29:19Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-145693 · Microsoft Exchange Server</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-145693/2026-12-07T22:29:19Z</id>
+    <updated>2026-12-07T22:29:19Z</updated>
+    <summary>Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-80326 · Ping Identity PingIDM</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-80326"/>
@@ -349,12 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-119977/2026-11-03T20:46:11Z</id>
     <updated>2026-11-03T20:46:11Z</updated>
     <summary>WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-118527 · Ivanti Connect Secure</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-118527"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-118527/2026-10-30T17:42:52Z</id>
-    <updated>2026-10-30T17:42:52Z</updated>
-    <summary>Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.</summary>
   </entry>
 </feed>
