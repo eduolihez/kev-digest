@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-04T22:19Z",
+ "generatedAt": "2026-12-07T06:20Z",
  "catalogVersion": "2026.12.04",
  "dateReleased": "2026-12-04T18:49:17.5459Z",
- "lastUpdated": "2026-12-06",
+ "lastUpdated": "2026-12-07",
  "totalTracked": 1814,
  "newToday": 0,
  "recentAdditions": [
@@ -866,27 +866,32 @@
   {
    "cveID": "CVE-2026-139934",
    "dueDate": "2026-12-07",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-80325",
    "dueDate": "2026-12-07",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-80326",
    "dueDate": "2026-12-07",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2025-41450",
    "dueDate": "2026-12-09",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-133311",
    "dueDate": "2026-12-09",
-   "diasRestantes": 3
+   "diasRestantes": 2
+  },
+  {
+   "cveID": "CVE-2026-125160",
+   "dueDate": "2026-12-14",
+   "diasRestantes": 7
   }
  ]
 }

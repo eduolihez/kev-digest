@@ -31,9 +31,9 @@ Actions.
 | **Known ransomware use** | 362 |
 | **Catalog version** | 2026.12.04 |
 | **Published by CISA** | 2026-12-04T18:49:17.5459Z |
-| **Last change detected** | 2026-12-04 22:19 UTC |
-| **Deadlines within 7 days** | 5 |
-| **Latest digest** | [`digest/2026-12-04.md`](digest/2026-12-04.md) |
+| **Last change detected** | 2026-12-07 06:20 UTC |
+| **Deadlines within 7 days** | 6 |
+| **Latest digest** | [`digest/2026-12-07.md`](digest/2026-12-07.md) |
 
 <!-- KEV-STATS:END -->
 
