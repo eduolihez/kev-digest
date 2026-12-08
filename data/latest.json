@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-07T22:29Z",
- "catalogVersion": "2026.12.07",
- "dateReleased": "2026-12-07T17:52:49.0146Z",
+ "generatedAt": "2026-12-08T23:06Z",
+ "catalogVersion": "2026.12.08",
+ "dateReleased": "2026-12-08T17:37:16.9325Z",
  "lastUpdated": "2026-12-08",
  "totalTracked": 1815,
  "newToday": 0,
@@ -846,7 +846,7 @@
    "epssPercentile": 0.99989
   }
  ],
- "ransomwareTracked": 362,
+ "ransomwareTracked": 363,
  "watchlistHits": [],
  "dueSoon": [
   {
