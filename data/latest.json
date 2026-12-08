@@ -4,9 +4,9 @@
  "generatedAt": "2026-12-07T22:29Z",
  "catalogVersion": "2026.12.07",
  "dateReleased": "2026-12-07T17:52:49.0146Z",
- "lastUpdated": "2026-12-07",
+ "lastUpdated": "2026-12-08",
  "totalTracked": 1815,
- "newToday": 1,
+ "newToday": 0,
  "recentAdditions": [
   {
    "cveID": "CVE-2026-145693",
@@ -844,72 +844,30 @@
    "cvssVersion": "3.1",
    "epss": 0.99997,
    "epssPercentile": 0.99989
-  },
-  {
-   "cveID": "CVE-2026-114625",
-   "vendorProject": "Arista",
-   "product": "VeloCloud Orchestrator",
-   "vulnerabilityName": "Arista VeloCloud Orchestrator SQL Injection Vulnerability",
-   "dateAdded": "2026-10-23",
-   "dueDate": "2026-10-26",
-   "shortDescription": "Arista VeloCloud Orchestrator on-prem contains a SQL injection vulnerability that may allow a remote attacker to access privileged internal functionality and impact the VCO host. Successful exploitation may compromise the confidentiality, integrity, and availability of the orchestrator and data managed by the orchestrator.",
-   "knownRansomware": false,
-   "cvss": 9.9,
-   "cvssSeverity": "Critical",
-   "cvssVersion": "3.1",
-   "epss": 0.00555,
-   "epssPercentile": 0.45586
-  },
-  {
-   "cveID": "CVE-2026-110447",
-   "vendorProject": "Collabora",
-   "product": "Collabora Online – Built-in CODE Server",
-   "vulnerabilityName": "Collabora Online – Built-in CODE Server OS Command Injection Vulnerability",
-   "dateAdded": "2026-10-23",
-   "dueDate": "2026-10-26",
-   "shortDescription": "Collabora Collabora Online – Built-in CODE Server when used within the NextCloud platform contains an OS command injection vulnerability that allows for remote code execution when the CODE server isn't running.",
-   "knownRansomware": false,
-   "epss": 0.01225,
-   "epssPercentile": 0.68615
   }
  ],
  "ransomwareTracked": 362,
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2026-139934",
-   "dueDate": "2026-12-07",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-80325",
-   "dueDate": "2026-12-07",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-80326",
-   "dueDate": "2026-12-07",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2025-41450",
    "dueDate": "2026-12-09",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-133311",
    "dueDate": "2026-12-09",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-145693",
    "dueDate": "2026-12-10",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-125160",
    "dueDate": "2026-12-14",
-   "diasRestantes": 7
+   "diasRestantes": 6
   }
  ]
 }
