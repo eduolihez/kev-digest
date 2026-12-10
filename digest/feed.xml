@@ -5,8 +5,50 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-08T23:06:35Z</updated>
+  <updated>2026-12-10T02:24:26Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-52910 · Linux Kernel</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-52910"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-52910/2026-12-10T02:24:26Z</id>
+    <updated>2026-12-10T02:24:26Z</updated>
+    <summary>Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-23871 · Meta Platforms WhatsApp</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-23871"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-23871/2026-12-10T02:24:26Z</id>
+    <updated>2026-12-10T02:24:26Z</updated>
+    <summary>Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-145717 · F5 BIG-IP APM</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-145717/2026-12-10T02:24:26Z</id>
+    <updated>2026-12-10T02:24:26Z</updated>
+    <summary>F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-144435 · F5 AI Guardrails and Red Team</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-144435"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-144435/2026-12-10T02:24:26Z</id>
+    <updated>2026-12-10T02:24:26Z</updated>
+    <summary>F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-142748 · Microsoft .NET Framework</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-142748/2026-12-10T02:24:26Z</id>
+    <updated>2026-12-10T02:24:26Z</updated>
+    <summary>Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-131530 · Cisco Secure Email Gateway</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-131530"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-131530/2026-12-10T02:24:26Z</id>
+    <updated>2026-12-10T02:24:26Z</updated>
+    <summary>Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.</summary>
+  </entry>
   <entry>
     <title>Modificada: CVE-2026-72898 · Metabase Metabase</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-72898"/>
@@ -314,47 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-111560/2026-11-10T21:11:40Z</id>
     <updated>2026-11-10T21:11:40Z</updated>
     <summary>Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted ti</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-123218 · IBM Aspera Faspex</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-123218"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-123218/2026-11-09T21:56:01Z</id>
-    <updated>2026-11-09T21:56:01Z</updated>
-    <summary>IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-123158 · OpenBSD OpenSSH</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-123158"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-123158/2026-11-09T21:56:01Z</id>
-    <updated>2026-11-09T21:56:01Z</updated>
-    <summary>OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-116779 · SignalWire FreeSwitch</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-116779"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-116779/2026-11-09T21:56:01Z</id>
-    <updated>2026-11-09T21:56:01Z</updated>
-    <summary>SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-102895 · GPUStack GPUStack</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-102895"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-102895/2026-11-09T21:56:01Z</id>
-    <updated>2026-11-09T21:56:01Z</updated>
-    <summary>GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-19868 · SonicWall SonicOS SSLVPN</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-19868"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-19868/2026-11-07T00:37:01Z</id>
-    <updated>2026-11-07T00:37:01Z</updated>
-    <summary>SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2024-27834 · Apple Multiple Products</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-27834"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2024-27834/2026-11-05T01:16:57Z</id>
-    <updated>2026-11-05T01:16:57Z</updated>
-    <summary>Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.</summary>
   </entry>
 </feed>
