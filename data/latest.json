@@ -1,13 +1,58 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-10T02:24Z",
- "catalogVersion": "2026.12.09",
- "dateReleased": "2026-12-09T20:16:27.4496Z",
+ "generatedAt": "2026-12-10T17:43Z",
+ "catalogVersion": "2026.12.10",
+ "dateReleased": "2026-12-10T16:22:50.0671Z",
  "lastUpdated": "2026-12-10",
- "totalTracked": 1821,
- "newToday": 6,
+ "totalTracked": 1824,
+ "newToday": 9,
  "recentAdditions": [
+  {
+   "cveID": "CVE-2026-136858",
+   "vendorProject": "JetBrains",
+   "product": "TeamCity",
+   "vulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "dateAdded": "2026-12-10",
+   "dueDate": "2026-12-13",
+   "shortDescription": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+   "knownRansomware": false,
+   "cvss": 9.1,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.01662,
+   "epssPercentile": 0.77767
+  },
+  {
+   "cveID": "CVE-2026-147577",
+   "vendorProject": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "vulnerabilityName": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "dateAdded": "2026-12-10",
+   "dueDate": "2026-12-13",
+   "shortDescription": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.00991,
+   "epssPercentile": 0.64033
+  },
+  {
+   "cveID": "CVE-2026-0342",
+   "vendorProject": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "vulnerabilityName": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "dateAdded": "2026-12-10",
+   "dueDate": "2026-12-24",
+   "shortDescription": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+   "knownRansomware": false,
+   "cvss": 7.5,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1",
+   "epss": 0.00426,
+   "epssPercentile": 0.38758
+  },
   {
    "cveID": "CVE-2026-23871",
    "vendorProject": "Meta Platforms",
@@ -957,6 +1002,16 @@
    "cveID": "CVE-2026-52910",
    "dueDate": "2026-12-12",
    "diasRestantes": 2
+  },
+  {
+   "cveID": "CVE-2026-136858",
+   "dueDate": "2026-12-13",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-147577",
+   "dueDate": "2026-12-13",
+   "diasRestantes": 3
   },
   {
    "cveID": "CVE-2026-125160",

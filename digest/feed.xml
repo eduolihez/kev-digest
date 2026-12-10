@@ -5,8 +5,29 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-10T02:24:26Z</updated>
+  <updated>2026-12-10T17:43:16Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-147577 · Fortinet FortiAnalyzer and FortiManager</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-147577/2026-12-10T17:43:16Z</id>
+    <updated>2026-12-10T17:43:16Z</updated>
+    <summary>Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-136858 · JetBrains TeamCity</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-136858"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-136858/2026-12-10T17:43:16Z</id>
+    <updated>2026-12-10T17:43:16Z</updated>
+    <summary>JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-0342 · Palo Alto Networks PAN-OS</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-0342"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-0342/2026-12-10T17:43:16Z</id>
+    <updated>2026-12-10T17:43:16Z</updated>
+    <summary>Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-52910 · Linux Kernel</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-52910"/>
@@ -335,26 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-124194/2026-11-10T21:11:40Z</id>
     <updated>2026-11-10T21:11:40Z</updated>
     <summary>Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-116606 · Barracuda Networks Barracuda Email Security Gateway (ESG)</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-116606"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-116606/2026-11-10T21:11:40Z</id>
-    <updated>2026-11-10T21:11:40Z</updated>
-    <summary>Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-111793 · Openwave Messaging Limited Webtop Media Transcoder</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-111793"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-111793/2026-11-10T21:11:40Z</id>
-    <updated>2026-11-10T21:11:40Z</updated>
-    <summary>Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experience.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-111560 · Barracuda Networks Multiple Products</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-111560"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-111560/2026-11-10T21:11:40Z</id>
-    <updated>2026-11-10T21:11:40Z</updated>
-    <summary>Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted ti</summary>
   </entry>
 </feed>
