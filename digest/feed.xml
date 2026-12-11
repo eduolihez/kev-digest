@@ -5,8 +5,22 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-10T17:43:16Z</updated>
+  <updated>2026-12-11T08:53:54Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Modificada: CVE-2026-142748 · Microsoft .NET Framework</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2026-142748/2026-12-11T08:53:54Z</id>
+    <updated>2026-12-11T08:53:54Z</updated>
+    <summary>Cambios: uso en ransomware</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-105519 · Microsoft Windows</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-105519"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-105519/2026-12-11T08:53:54Z</id>
+    <updated>2026-12-11T08:53:54Z</updated>
+    <summary>Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-147577 · Fortinet FortiAnalyzer and FortiManager</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577"/>
@@ -342,19 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-20320/2026-11-10T21:11:40Z</id>
     <updated>2026-11-10T21:11:40Z</updated>
     <summary>Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-125350 · Google Chromium</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-125350"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-125350/2026-11-10T21:11:40Z</id>
-    <updated>2026-11-10T21:11:40Z</updated>
-    <summary>Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-124194 · Microsoft Office</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-124194"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-124194/2026-11-10T21:11:40Z</id>
-    <updated>2026-11-10T21:11:40Z</updated>
-    <summary>Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.</summary>
   </entry>
 </feed>

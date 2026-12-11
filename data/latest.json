@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-10T17:43Z",
+ "generatedAt": "2026-12-11T08:53Z",
  "catalogVersion": "2026.12.10",
- "dateReleased": "2026-12-10T16:22:50.0671Z",
- "lastUpdated": "2026-12-10",
- "totalTracked": 1824,
- "newToday": 9,
+ "dateReleased": "2026-12-10T20:48:33.5411Z",
+ "lastUpdated": "2026-12-11",
+ "totalTracked": 1825,
+ "newToday": 1,
  "recentAdditions": [
   {
    "cveID": "CVE-2026-136858",
@@ -54,6 +54,19 @@
    "epssPercentile": 0.38758
   },
   {
+   "cveID": "CVE-2026-105519",
+   "vendorProject": "Microsoft",
+   "product": "Windows",
+   "vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "dateAdded": "2026-12-10",
+   "dueDate": "2026-12-13",
+   "shortDescription": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+   "knownRansomware": false,
+   "cvss": 8.1,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1"
+  },
+  {
    "cveID": "CVE-2026-23871",
    "vendorProject": "Meta Platforms",
    "product": "WhatsApp",
@@ -91,7 +104,7 @@
    "dateAdded": "2026-12-09",
    "dueDate": "2026-12-12",
    "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-   "knownRansomware": false,
+   "knownRansomware": true,
    "cvss": 9.8,
    "cvssSeverity": "Critical",
    "cvssVersion": "3.1",
@@ -943,85 +956,55 @@
    "knownRansomware": false,
    "epss": 0.55483,
    "epssPercentile": 0.9903
-  },
-  {
-   "cveID": "CVE-2026-109618",
-   "vendorProject": "PHP Group",
-   "product": "PHP",
-   "vulnerabilityName": "PHP Memory Corruption Vulnerability",
-   "dateAdded": "2026-10-26",
-   "dueDate": "2026-10-29",
-   "shortDescription": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution.",
-   "knownRansomware": false,
-   "cvss": 9.8,
-   "cvssSeverity": "Critical",
-   "cvssVersion": "3.1",
-   "epss": 0.99981,
-   "epssPercentile": 0.99981
-  },
-  {
-   "cveID": "CVE-2026-109619",
-   "vendorProject": "PHP Group",
-   "product": "PHP",
-   "vulnerabilityName": "PHP Stale Internal Request-State Vulnerability",
-   "dateAdded": "2026-10-26",
-   "dueDate": "2026-10-29",
-   "shortDescription": "PHP contains a stale internal request-state vulnerability that allows for unauthenticated remote code execution.",
-   "knownRansomware": false,
-   "cvss": 8.1,
-   "cvssSeverity": "High",
-   "cvssVersion": "3.1",
-   "epss": 0.99997,
-   "epssPercentile": 0.99989
   }
  ],
- "ransomwareTracked": 363,
+ "ransomwareTracked": 364,
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2026-145693",
-   "dueDate": "2026-12-10",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2026-131530",
    "dueDate": "2026-12-12",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-142748",
    "dueDate": "2026-12-12",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-145717",
    "dueDate": "2026-12-12",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-52910",
    "dueDate": "2026-12-12",
+   "diasRestantes": 1
+  },
+  {
+   "cveID": "CVE-2026-105519",
+   "dueDate": "2026-12-13",
    "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-136858",
    "dueDate": "2026-12-13",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-147577",
    "dueDate": "2026-12-13",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-125160",
    "dueDate": "2026-12-14",
-   "diasRestantes": 4
+   "diasRestantes": 3
   },
   {
    "cveID": "CVE-2026-87887",
    "dueDate": "2026-12-17",
-   "diasRestantes": 7
+   "diasRestantes": 6
   }
  ]
 }
