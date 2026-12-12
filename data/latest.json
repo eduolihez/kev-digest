@@ -1,13 +1,25 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-11T08:53Z",
- "catalogVersion": "2026.12.10",
- "dateReleased": "2026-12-10T20:48:33.5411Z",
- "lastUpdated": "2026-12-11",
- "totalTracked": 1825,
+ "generatedAt": "2026-12-12T02:08Z",
+ "catalogVersion": "2026.12.11",
+ "dateReleased": "2026-12-11T20:18:40.5654Z",
+ "lastUpdated": "2026-12-12",
+ "totalTracked": 1826,
  "newToday": 1,
  "recentAdditions": [
+  {
+   "cveID": "CVE-2026-140097",
+   "vendorProject": "Vite",
+   "product": "Vite",
+   "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "dateAdded": "2026-12-11",
+   "dueDate": "2026-12-14",
+   "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+   "knownRansomware": false,
+   "epss": 0.0233,
+   "epssPercentile": 0.84358
+  },
   {
    "cveID": "CVE-2026-136858",
    "vendorProject": "JetBrains",
@@ -929,33 +941,6 @@
    "cvssVersion": "3.1",
    "epss": 0.10192,
    "epssPercentile": 0.95651
-  },
-  {
-   "cveID": "CVE-2026-48356",
-   "vendorProject": "Adobe",
-   "product": "Commerce and Magento",
-   "vulnerabilityName": "Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "dateAdded": "2026-10-27",
-   "dueDate": "2026-11-10",
-   "shortDescription": "Adobe Commerce and Magento contain an unrestricted upload of file with dangerous type vulnerability that could result in arbitrary code execution in the context of the current user, potentially gaining elevated access or control over the victim's account or session.",
-   "knownRansomware": false,
-   "cvss": 9.3,
-   "cvssSeverity": "Critical",
-   "cvssVersion": "3.1",
-   "epss": 0.30582,
-   "epssPercentile": 0.98231
-  },
-  {
-   "cveID": "CVE-2026-111497",
-   "vendorProject": "Google",
-   "product": "Brotli",
-   "vulnerabilityName": "Google Brotli Unchecked Return Value Vulnerability",
-   "dateAdded": "2026-10-27",
-   "dueDate": "2026-11-10",
-   "shortDescription": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
-   "knownRansomware": false,
-   "epss": 0.55483,
-   "epssPercentile": 0.9903
   }
  ],
  "ransomwareTracked": 364,
@@ -964,47 +949,52 @@
   {
    "cveID": "CVE-2026-131530",
    "dueDate": "2026-12-12",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-142748",
    "dueDate": "2026-12-12",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-145717",
    "dueDate": "2026-12-12",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-52910",
    "dueDate": "2026-12-12",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-105519",
    "dueDate": "2026-12-13",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-136858",
    "dueDate": "2026-12-13",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-147577",
    "dueDate": "2026-12-13",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-125160",
    "dueDate": "2026-12-14",
-   "diasRestantes": 3
+   "diasRestantes": 2
+  },
+  {
+   "cveID": "CVE-2026-140097",
+   "dueDate": "2026-12-14",
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-87887",
    "dueDate": "2026-12-17",
-   "diasRestantes": 6
+   "diasRestantes": 5
   }
  ]
 }
