@@ -4,9 +4,9 @@
  "generatedAt": "2026-12-12T02:08Z",
  "catalogVersion": "2026.12.11",
  "dateReleased": "2026-12-11T20:18:40.5654Z",
- "lastUpdated": "2026-12-12",
+ "lastUpdated": "2026-12-13",
  "totalTracked": 1826,
- "newToday": 1,
+ "newToday": 0,
  "recentAdditions": [
   {
    "cveID": "CVE-2026-140097",
@@ -911,90 +911,40 @@
    "cvssVersion": "3.1",
    "epss": 0.00574,
    "epssPercentile": 0.47308
-  },
-  {
-   "cveID": "CVE-2026-41709",
-   "vendorProject": "Broadcom",
-   "product": "VMware ESX",
-   "vulnerabilityName": "Broadcom VMWare ESX Insufficient Logging Vulnerability",
-   "dateAdded": "2026-10-28",
-   "dueDate": "2026-11-11",
-   "shortDescription": "Broadcom VMWare ESX contains an insufficient logging vulnerability that could allow a malicious actor with admin access to perform certain operations without being logged.",
-   "knownRansomware": false,
-   "cvss": 2.7,
-   "cvssSeverity": "Low",
-   "cvssVersion": "3.1",
-   "epss": 0.00297,
-   "epssPercentile": 0.22291
-  },
-  {
-   "cveID": "CVE-2026-46300",
-   "vendorProject": "Linux",
-   "product": "Kernel",
-   "vulnerabilityName": "Linux Kernel Missing Initialization of a Variable Vulnerability",
-   "dateAdded": "2026-10-28",
-   "dueDate": "2026-10-31",
-   "shortDescription": "Linux Kernel contains a missing initialization of a variable vulnerability that could allow for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing, causing ESP input processing to decrypt shared fragments in place. This vulnerability can be chained with CVE-2026-109618 and CVE-2026-109619 to implant PHP webshells and run commands as root.",
-   "knownRansomware": false,
-   "cvss": 7.8,
-   "cvssSeverity": "High",
-   "cvssVersion": "3.1",
-   "epss": 0.10192,
-   "epssPercentile": 0.95651
   }
  ],
  "ransomwareTracked": 364,
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2026-131530",
-   "dueDate": "2026-12-12",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-142748",
-   "dueDate": "2026-12-12",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-145717",
-   "dueDate": "2026-12-12",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-52910",
-   "dueDate": "2026-12-12",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2026-105519",
    "dueDate": "2026-12-13",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-136858",
    "dueDate": "2026-12-13",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-147577",
    "dueDate": "2026-12-13",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-125160",
    "dueDate": "2026-12-14",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-140097",
    "dueDate": "2026-12-14",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-87887",
    "dueDate": "2026-12-17",
-   "diasRestantes": 5
+   "diasRestantes": 4
   }
  ]
 }
