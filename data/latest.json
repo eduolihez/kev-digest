@@ -4,7 +4,7 @@
  "generatedAt": "2026-12-12T02:08Z",
  "catalogVersion": "2026.12.11",
  "dateReleased": "2026-12-11T20:18:40.5654Z",
- "lastUpdated": "2026-12-13",
+ "lastUpdated": "2026-12-14",
  "totalTracked": 1826,
  "newToday": 0,
  "recentAdditions": [
@@ -881,70 +881,25 @@
    "cvssVersion": "3.1",
    "epss": 0.00316,
    "epssPercentile": 0.24569
-  },
-  {
-   "cveID": "CVE-2026-97229",
-   "vendorProject": "GitLab",
-   "product": "Community Edition and Enterprise Edition",
-   "vulnerabilityName": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
-   "dateAdded": "2026-10-29",
-   "dueDate": "2026-11-01",
-   "shortDescription": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation.",
-   "knownRansomware": false,
-   "cvss": 10.0,
-   "cvssSeverity": "Critical",
-   "cvssVersion": "3.1",
-   "epss": 0.18427,
-   "epssPercentile": 0.97229
-  },
-  {
-   "cveID": "CVE-2026-76418",
-   "vendorProject": "Cisco",
-   "product": "Secure Firewall ASA Software and Cisco Secure FTD Software",
-   "vulnerabilityName": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
-   "dateAdded": "2026-10-29",
-   "dueDate": "2026-11-01",
-   "shortDescription": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software contains an unchecked return value to NULL pointer dereference vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition.",
-   "knownRansomware": false,
-   "cvss": 8.6,
-   "cvssSeverity": "High",
-   "cvssVersion": "3.1",
-   "epss": 0.00574,
-   "epssPercentile": 0.47308
   }
  ],
  "ransomwareTracked": 364,
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2026-105519",
-   "dueDate": "2026-12-13",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-136858",
-   "dueDate": "2026-12-13",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-147577",
-   "dueDate": "2026-12-13",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2026-125160",
    "dueDate": "2026-12-14",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-140097",
    "dueDate": "2026-12-14",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-87887",
    "dueDate": "2026-12-17",
-   "diasRestantes": 4
+   "diasRestantes": 3
   }
  ]
 }
