@@ -5,8 +5,155 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-16T08:22:12Z</updated>
+  <updated>2026-12-16T19:16:44Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-86934 · Claris FileMaker Server</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-86934"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-86934/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-58073 · Veeam Service Provider Console</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58073"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-58073/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-58072 · Veeam Service Provider Console</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58072"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-58072/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-41225 · F5 BIG-IP</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-41225"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-41225/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-142383 · Fortinet FortiWeb</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-142383"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-142383/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-131524 · Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-131524"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-131524/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-120017 · SAP NetWeaver AS ABAP and ABAP Platform</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-120017"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-120017/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2025-54249 · Adobe Experience Manager</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-54249"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-54249/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2025-46337 · ADOdb ADOdb</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-46337"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-46337/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2025-4576 · Liferay Portal and DXP</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-4576"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-4576/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2025-4388 · Liferay Portal and DXP</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-4388"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-4388/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2025-4123 · Grafana Grafana</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-4123"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-4123/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized re</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2025-29927 · Vercel Next.js</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-29927"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-29927/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2024-38474 · Apache HTTP Server</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-38474"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2024-38474/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2024-37152 · Argo Project Argo CD</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-37152"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2024-37152/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2024-3157 · Google Chromium</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-3157"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2024-3157/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2024-25608 · Liferay Portal and DXP</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-25608"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2024-25608/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2023-45648 · Apache Tomcat</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2023-45648"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2023-45648/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2022-32793 · Apple Multiple Products</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2022-32793"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2022-32793/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2022-26771 · Apple Multiple Products</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2022-26771"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2022-26771/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2022-0342 · Zyxel Multiple Firewalls</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2022-0342"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2022-0342/2026-12-16T19:16:44Z</id>
+    <updated>2026-12-16T19:16:44Z</updated>
+    <summary>Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.</summary>
+  </entry>
   <entry>
     <title>Modificada: CVE-2025-54309 · CrushFTP CrushFTP</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-54309"/>
@@ -209,152 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-133324/2026-11-26T01:33:52Z</id>
     <updated>2026-11-26T01:33:52Z</updated>
     <summary>Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-133323 · Mitel MiCollab</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133323"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-133323/2026-11-26T01:33:52Z</id>
-    <updated>2026-11-26T01:33:52Z</updated>
-    <summary>Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-133311 · Mitel MiCollab</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133311"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-133311/2026-11-26T01:33:52Z</id>
-    <updated>2026-11-26T01:33:52Z</updated>
-    <summary>Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-133303 · Mitel MiCollab</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133303"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-133303/2026-11-26T01:33:52Z</id>
-    <updated>2026-11-26T01:33:52Z</updated>
-    <summary>Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-133275 · Mitel MiCollab</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133275"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-133275/2026-11-26T01:33:52Z</id>
-    <updated>2026-11-26T01:33:52Z</updated>
-    <summary>Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2025-41450 · Danfoss AK-SM 800A Series</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-41450"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-41450/2026-11-26T01:33:52Z</id>
-    <updated>2026-11-26T01:33:52Z</updated>
-    <summary>Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2023-25915 · Danfoss AK-SM 800A Series</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2023-25915"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2023-25915/2026-11-26T01:33:52Z</id>
-    <updated>2026-11-26T01:33:52Z</updated>
-    <summary>Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2023-25914 · Danfoss AK-SM 800A Series</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2023-25914"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2023-25914/2026-11-26T01:33:52Z</id>
-    <updated>2026-11-26T01:33:52Z</updated>
-    <summary>Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-103406 · Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-103406"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-103406/2026-11-25T16:48:00Z</id>
-    <updated>2026-11-25T16:48:00Z</updated>
-    <summary>Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-132224 · Optimizely Web Experimentation</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-132224"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-132224/2026-11-24T19:55:47Z</id>
-    <updated>2026-11-24T19:55:47Z</updated>
-    <summary>Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websi</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-132165 · Drupal Core</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-132165"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-132165/2026-11-24T19:55:47Z</id>
-    <updated>2026-11-24T19:55:47Z</updated>
-    <summary>Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-131914 · Idunno AntiCsrf</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-131914"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-131914/2026-11-24T19:55:47Z</id>
-    <updated>2026-11-24T19:55:47Z</updated>
-    <summary>Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.</summary>
-  </entry>
-  <entry>
-    <title>Modificada: CVE-2024-10441 · Synology DiskStation Manager (DSM)</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-10441"/>
-    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2024-10441/2026-11-23T23:23:28Z</id>
-    <updated>2026-11-23T23:23:28Z</updated>
-    <summary>Cambios: uso en ransomware</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-134624 · N-able MailAssure</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-134624"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-134624/2026-11-23T23:23:28Z</id>
-    <updated>2026-11-23T23:23:28Z</updated>
-    <summary>N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-133968 · Project MONAI MONAI Label</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133968"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-133968/2026-11-23T23:23:28Z</id>
-    <updated>2026-11-23T23:23:28Z</updated>
-    <summary>Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-76466 · Cisco Expressway Series</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-76466"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-76466/2026-11-20T19:37:22Z</id>
-    <updated>2026-11-20T19:37:22Z</updated>
-    <summary>Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-129448 · Apache Roller</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-129448"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-129448/2026-11-20T19:37:22Z</id>
-    <updated>2026-11-20T19:37:22Z</updated>
-    <summary>Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-123890 · Broadcom VMware vCenter</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-123890"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-123890/2026-11-20T19:37:22Z</id>
-    <updated>2026-11-20T19:37:22Z</updated>
-    <summary>Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2025-42884 · SAP NetWeaver</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-42884"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-42884/2026-11-20T19:37:22Z</id>
-    <updated>2026-11-20T19:37:22Z</updated>
-    <summary>SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-90817 · Vanderbilt University Research Electronic Data Capture (REDCap)</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-90817"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-90817/2026-11-18T19:58:42Z</id>
-    <updated>2026-11-18T19:58:42Z</updated>
-    <summary>Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that access an unintended controller route from a public survey context and supply a crafted file-path or stream parameter during data import processing</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-90436 · Apache Axis</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-90436"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-90436/2026-11-18T19:58:42Z</id>
-    <updated>2026-11-18T19:58:42Z</updated>
-    <summary>Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised t</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-40217 · BerriAI LiteLLM</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-40217"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-40217/2026-11-18T19:58:42Z</id>
-    <updated>2026-11-18T19:58:42Z</updated>
-    <summary>BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.</summary>
   </entry>
 </feed>

@@ -1,13 +1,317 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-16T08:22Z",
- "catalogVersion": "2026.12.15",
- "dateReleased": "2026-12-15T17:48:53.3599Z",
+ "generatedAt": "2026-12-16T19:16Z",
+ "catalogVersion": "2026.12.16",
+ "dateReleased": "2026-12-16T17:50:52.8355Z",
  "lastUpdated": "2026-12-16",
- "totalTracked": 1828,
- "newToday": 2,
+ "totalTracked": 1849,
+ "newToday": 23,
  "recentAdditions": [
+  {
+   "cveID": "CVE-2022-32793",
+   "vendorProject": "Apple",
+   "product": "Multiple Products",
+   "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+   "knownRansomware": false,
+   "cvss": 7.5,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1",
+   "epss": 0.0119,
+   "epssPercentile": 0.69458
+  },
+  {
+   "cveID": "CVE-2022-26771",
+   "vendorProject": "Apple",
+   "product": "Multiple Products",
+   "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+   "knownRansomware": false,
+   "cvss": 7.8,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1",
+   "epss": 0.01104,
+   "epssPercentile": 0.6736
+  },
+  {
+   "cveID": "CVE-2024-3157",
+   "vendorProject": "Google",
+   "product": "Chromium",
+   "vulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-30",
+   "shortDescription": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+   "knownRansomware": false,
+   "cvss": 9.6,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.00857,
+   "epssPercentile": 0.60125
+  },
+  {
+   "cveID": "CVE-2026-120017",
+   "vendorProject": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+   "knownRansomware": false,
+   "cvss": 10.0,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.0044,
+   "epssPercentile": 0.39881
+  },
+  {
+   "cveID": "CVE-2025-29927",
+   "vendorProject": "Vercel",
+   "product": "Next.js",
+   "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+   "knownRansomware": false,
+   "cvss": 9.1,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.99225,
+   "epssPercentile": 0.99937
+  },
+  {
+   "cveID": "CVE-2026-86934",
+   "vendorProject": "Claris",
+   "product": "FileMaker Server",
+   "vulnerabilityName": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+   "knownRansomware": false,
+   "epss": 0.00315,
+   "epssPercentile": 0.261
+  },
+  {
+   "cveID": "CVE-2026-58072",
+   "vendorProject": "Veeam",
+   "product": "Service Provider Console",
+   "vulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+   "knownRansomware": false,
+   "epss": 0.00474,
+   "epssPercentile": 0.42537
+  },
+  {
+   "cveID": "CVE-2026-58073",
+   "vendorProject": "Veeam",
+   "product": "Service Provider Console",
+   "vulnerabilityName": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+   "knownRansomware": false,
+   "epss": 0.00317,
+   "epssPercentile": 0.26279
+  },
+  {
+   "cveID": "CVE-2026-41225",
+   "vendorProject": "F5",
+   "product": "BIG-IP",
+   "vulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+   "knownRansomware": false,
+   "cvss": 9.1,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.00367,
+   "epssPercentile": 0.32401
+  },
+  {
+   "cveID": "CVE-2025-54249",
+   "vendorProject": "Adobe",
+   "product": "Experience Manager",
+   "vulnerabilityName": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-30",
+   "shortDescription": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+   "knownRansomware": false,
+   "cvss": 6.5,
+   "cvssSeverity": "Medium",
+   "cvssVersion": "3.1",
+   "epss": 0.02248,
+   "epssPercentile": 0.83772
+  },
+  {
+   "cveID": "CVE-2025-4576",
+   "vendorProject": "Liferay",
+   "product": "Portal and DXP",
+   "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+   "knownRansomware": false,
+   "cvss": 6.1,
+   "cvssSeverity": "Medium",
+   "cvssVersion": "3.1",
+   "epss": 0.00648,
+   "epssPercentile": 0.52672
+  },
+  {
+   "cveID": "CVE-2025-4123",
+   "vendorProject": "Grafana",
+   "product": "Grafana",
+   "vulnerabilityName": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-30",
+   "shortDescription": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+   "knownRansomware": false,
+   "cvss": 7.6,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1",
+   "epss": 0.97396,
+   "epssPercentile": 0.99898
+  },
+  {
+   "cveID": "CVE-2025-4388",
+   "vendorProject": "Liferay",
+   "product": "Portal and DXP",
+   "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+   "knownRansomware": false,
+   "cvss": 6.1,
+   "cvssSeverity": "Medium",
+   "cvssVersion": "3.1",
+   "epss": 0.03895,
+   "epssPercentile": 0.90748
+  },
+  {
+   "cveID": "CVE-2025-46337",
+   "vendorProject": "ADOdb",
+   "product": "ADOdb",
+   "vulnerabilityName": "ADOdb SQL Injection Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+   "knownRansomware": false,
+   "cvss": 10.0,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.00771,
+   "epssPercentile": 0.57396
+  },
+  {
+   "cveID": "CVE-2024-38474",
+   "vendorProject": "Apache",
+   "product": "HTTP Server",
+   "vulnerabilityName": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.02456,
+   "epssPercentile": 0.85204
+  },
+  {
+   "cveID": "CVE-2024-25608",
+   "vendorProject": "Liferay",
+   "product": "Portal and DXP",
+   "vulnerabilityName": "Liferay Portal and DXP Open Redirect Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-30",
+   "shortDescription": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+   "knownRansomware": false,
+   "cvss": 6.1,
+   "cvssSeverity": "Medium",
+   "cvssVersion": "3.1",
+   "epss": 0.00968,
+   "epssPercentile": 0.635
+  },
+  {
+   "cveID": "CVE-2024-37152",
+   "vendorProject": "Argo Project",
+   "product": "Argo CD",
+   "vulnerabilityName": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+   "knownRansomware": false,
+   "cvss": 5.3,
+   "cvssSeverity": "Medium",
+   "cvssVersion": "3.1",
+   "epss": 0.02348,
+   "epssPercentile": 0.84501
+  },
+  {
+   "cveID": "CVE-2023-45648",
+   "vendorProject": "Apache",
+   "product": "Tomcat",
+   "vulnerabilityName": "Apache Tomcat Improper Input Validation Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+   "knownRansomware": false,
+   "cvss": 5.3,
+   "cvssSeverity": "Medium",
+   "cvssVersion": "3.1",
+   "epss": 0.05883,
+   "epssPercentile": 0.93535
+  },
+  {
+   "cveID": "CVE-2022-0342",
+   "vendorProject": "Zyxel",
+   "product": "Multiple Firewalls",
+   "vulnerabilityName": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.94874,
+   "epssPercentile": 0.99861
+  },
+  {
+   "cveID": "CVE-2026-142383",
+   "vendorProject": "Fortinet",
+   "product": "FortiWeb",
+   "vulnerabilityName": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.02469,
+   "epssPercentile": 0.85287
+  },
+  {
+   "cveID": "CVE-2026-131524",
+   "vendorProject": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+   "knownRansomware": false,
+   "cvss": 10.0,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1"
+  },
   {
    "cveID": "CVE-2026-142119",
    "vendorProject": "ONLYOFFICE",
@@ -905,6 +1209,91 @@
    "cveID": "CVE-2026-142119",
    "dueDate": "2026-12-18",
    "diasRestantes": 2
+  },
+  {
+   "cveID": "CVE-2022-0342",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2022-26771",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2022-32793",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2023-45648",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2024-37152",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2024-38474",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2025-29927",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2025-4388",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2025-4576",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2025-46337",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-120017",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-131524",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-142383",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-41225",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-58072",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-58073",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-86934",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 3
   },
   {
    "cveID": "CVE-2026-144435",
