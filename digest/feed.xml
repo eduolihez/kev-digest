@@ -5,8 +5,36 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-12T02:08:59Z</updated>
+  <updated>2026-12-16T08:22:12Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Modificada: CVE-2025-54309 · CrushFTP CrushFTP</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-54309"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2025-54309/2026-12-16T08:22:12Z</id>
+    <updated>2026-12-16T08:22:12Z</updated>
+    <summary>Cambios: uso en ransomware</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2023-20867 · VMware Tools</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2023-20867"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2023-20867/2026-12-16T08:22:12Z</id>
+    <updated>2026-12-16T08:22:12Z</updated>
+    <summary>Cambios: uso en ransomware</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-142119 · ONLYOFFICE Workspace</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-142119"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-142119/2026-12-16T08:22:12Z</id>
+    <updated>2026-12-16T08:22:12Z</updated>
+    <summary>ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-123903 · Broadcom VMware vCenter Server</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-123903"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-123903/2026-12-16T08:22:12Z</id>
+    <updated>2026-12-16T08:22:12Z</updated>
+    <summary>Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-140097 · Vite Vite</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-140097"/>
@@ -328,33 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-40217/2026-11-18T19:58:42Z</id>
     <updated>2026-11-18T19:58:42Z</updated>
     <summary>BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2024-10441 · Synology DiskStation Manager (DSM)</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-10441"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2024-10441/2026-11-18T19:58:42Z</id>
-    <updated>2026-11-18T19:58:42Z</updated>
-    <summary>Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-115731 · Perforce Puppet Enterprise</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-115731"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-115731/2026-11-18T02:43:45Z</id>
-    <updated>2026-11-18T02:43:45Z</updated>
-    <summary>Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without strong</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-123039 · Check Point Multiple Products</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-123039"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-123039/2026-11-13T21:10:24Z</id>
-    <updated>2026-11-13T21:10:24Z</updated>
-    <summary>Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command to</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-114713 · UnrealIRCd UnrealIRCd</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-114713"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-114713/2026-11-13T21:10:24Z</id>
-    <updated>2026-11-13T21:10:24Z</updated>
-    <summary>UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.</summary>
   </entry>
 </feed>
