@@ -5,8 +5,15 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-16T19:16:44Z</updated>
+  <updated>2026-12-17T01:42:16Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-145705 · Microsoft Windows</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-145705"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-145705/2026-12-17T01:42:16Z</id>
+    <updated>2026-12-17T01:42:16Z</updated>
+    <summary>Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-86934 · Claris FileMaker Server</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-86934"/>
@@ -349,12 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-133469/2026-11-26T01:33:52Z</id>
     <updated>2026-11-26T01:33:52Z</updated>
     <summary>Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-133324 · Mitel MiCollab</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133324"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-133324/2026-11-26T01:33:52Z</id>
-    <updated>2026-11-26T01:33:52Z</updated>
-    <summary>Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.</summary>
   </entry>
 </feed>

@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-16T19:16Z",
+ "generatedAt": "2026-12-17T01:42Z",
  "catalogVersion": "2026.12.16",
- "dateReleased": "2026-12-16T17:50:52.8355Z",
- "lastUpdated": "2026-12-16",
- "totalTracked": 1849,
- "newToday": 23,
+ "dateReleased": "2026-12-16T20:17:57.528Z",
+ "lastUpdated": "2026-12-17",
+ "totalTracked": 1850,
+ "newToday": 1,
  "recentAdditions": [
   {
    "cveID": "CVE-2022-32793",
@@ -311,6 +311,21 @@
    "cvss": 10.0,
    "cvssSeverity": "Critical",
    "cvssVersion": "3.1"
+  },
+  {
+   "cveID": "CVE-2026-145705",
+   "vendorProject": "Microsoft",
+   "product": "Windows",
+   "vulnerabilityName": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "shortDescription": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+   "knownRansomware": false,
+   "cvss": 7.5,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1",
+   "epss": 0.76908,
+   "epssPercentile": 0.99562
   },
   {
    "cveID": "CVE-2026-142119",
@@ -1198,111 +1213,121 @@
   {
    "cveID": "CVE-2026-87887",
    "dueDate": "2026-12-17",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-123903",
    "dueDate": "2026-12-18",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-142119",
    "dueDate": "2026-12-18",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2022-0342",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2022-26771",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2022-32793",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2023-45648",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2024-37152",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2024-38474",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2025-29927",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2025-4388",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2025-4576",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2025-46337",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-120017",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-131524",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-142383",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
+  },
+  {
+   "cveID": "CVE-2026-145705",
+   "dueDate": "2026-12-19",
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-41225",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-58072",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-58073",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-86934",
    "dueDate": "2026-12-19",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-144435",
    "dueDate": "2026-12-23",
-   "diasRestantes": 7
+   "diasRestantes": 6
   },
   {
    "cveID": "CVE-2026-23871",
    "dueDate": "2026-12-23",
+   "diasRestantes": 6
+  },
+  {
+   "cveID": "CVE-2026-0342",
+   "dueDate": "2026-12-24",
    "diasRestantes": 7
   }
  ]
