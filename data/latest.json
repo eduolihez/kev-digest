@@ -1,13 +1,51 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-17T01:42Z",
- "catalogVersion": "2026.12.16",
- "dateReleased": "2026-12-16T20:17:57.528Z",
+ "generatedAt": "2026-12-17T21:46Z",
+ "catalogVersion": "2026.12.17",
+ "dateReleased": "2026-12-17T20:04:47.4534Z",
  "lastUpdated": "2026-12-17",
- "totalTracked": 1850,
- "newToday": 1,
+ "totalTracked": 1853,
+ "newToday": 4,
  "recentAdditions": [
+  {
+   "cveID": "CVE-2026-151754",
+   "vendorProject": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-17",
+   "dueDate": "2026-12-20",
+   "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.01145,
+   "epssPercentile": 0.68357
+  },
+  {
+   "cveID": "CVE-2026-154269",
+   "vendorProject": "Drupal",
+   "product": "Core",
+   "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+   "dateAdded": "2026-12-17",
+   "dueDate": "2026-12-20",
+   "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+   "knownRansomware": false,
+   "cvss": 5.3,
+   "cvssSeverity": "Medium",
+   "cvssVersion": "3.1"
+  },
+  {
+   "cveID": "CVE-2026-133146",
+   "vendorProject": "Ping Identity",
+   "product": "PingAM",
+   "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "dateAdded": "2026-12-17",
+   "dueDate": "2026-12-20",
+   "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+   "knownRansomware": false
+  },
   {
    "cveID": "CVE-2022-32793",
    "vendorProject": "Apple",
@@ -1314,6 +1352,21 @@
    "cveID": "CVE-2026-86934",
    "dueDate": "2026-12-19",
    "diasRestantes": 2
+  },
+  {
+   "cveID": "CVE-2026-133146",
+   "dueDate": "2026-12-20",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-151754",
+   "dueDate": "2026-12-20",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-154269",
+   "dueDate": "2026-12-20",
+   "diasRestantes": 3
   },
   {
    "cveID": "CVE-2026-144435",

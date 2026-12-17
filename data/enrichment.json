@@ -87,6 +87,8 @@
   "CVE-2026-145705": {"cvss": 7.5, "cvssSeverity": "High", "cvssVersion": "3.1", "epss": 0.76908, "epssPercentile": 0.99562},
   "CVE-2026-145717": {"cvss": 9.8, "cvssSeverity": "Critical", "cvssVersion": "3.1"},
   "CVE-2026-147577": {"cvss": 9.8, "cvssSeverity": "Critical", "cvssVersion": "3.1", "epss": 0.00991, "epssPercentile": 0.64033},
+  "CVE-2026-151754": {"cvss": 9.8, "cvssSeverity": "Critical", "cvssVersion": "3.1", "epss": 0.01145, "epssPercentile": 0.68357},
+  "CVE-2026-154269": {"cvss": 5.3, "cvssSeverity": "Medium", "cvssVersion": "3.1"},
   "CVE-2026-19490": {"epss": 0.03372, "epssPercentile": 0.88028},
   "CVE-2026-19868": {"cvss": 7.5, "cvssSeverity": "High", "cvssVersion": "3.1"},
   "CVE-2026-20079": {"cvss": 10.0, "cvssSeverity": "Critical", "cvssVersion": "3.1", "epss": 0.35946, "epssPercentile": 0.98374},

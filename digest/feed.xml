@@ -5,8 +5,29 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-17T01:42:16Z</updated>
+  <updated>2026-12-17T21:46:56Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-154269 · Drupal Core</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-154269/2026-12-17T21:46:56Z</id>
+    <updated>2026-12-17T21:46:56Z</updated>
+    <summary>Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-151754 · Barracuda Networks Email Security Gateway (ESG)</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-151754"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-151754/2026-12-17T21:46:56Z</id>
+    <updated>2026-12-17T21:46:56Z</updated>
+    <summary>Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-133146 · Ping Identity PingAM</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133146"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-133146/2026-12-17T21:46:56Z</id>
+    <updated>2026-12-17T21:46:56Z</updated>
+    <summary>Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-145705 · Microsoft Windows</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-145705"/>
@@ -335,26 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-136716/2026-11-28T01:05:44Z</id>
     <updated>2026-11-28T01:05:44Z</updated>
     <summary>Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-129243 · OSGeo GeoServer</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-129243"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-129243/2026-11-28T01:05:44Z</id>
-    <updated>2026-11-28T01:05:44Z</updated>
-    <summary>GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code exec</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-120705 · OSGeo GeoServer</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-120705"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-120705/2026-11-28T01:05:44Z</id>
-    <updated>2026-11-28T01:05:44Z</updated>
-    <summary>OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-133469 · Vates Xen Orchestra</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133469"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-133469/2026-11-26T01:33:52Z</id>
-    <updated>2026-11-26T01:33:52Z</updated>
-    <summary>Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.</summary>
   </entry>
 </feed>
