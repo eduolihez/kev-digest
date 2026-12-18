@@ -4,9 +4,9 @@
  "generatedAt": "2026-12-17T21:46Z",
  "catalogVersion": "2026.12.17",
  "dateReleased": "2026-12-17T20:04:47.4534Z",
- "lastUpdated": "2026-12-17",
+ "lastUpdated": "2026-12-18",
  "totalTracked": 1853,
- "newToday": 4,
+ "newToday": 0,
  "recentAdditions": [
   {
    "cveID": "CVE-2026-151754",
@@ -1249,139 +1249,134 @@
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2026-87887",
-   "dueDate": "2026-12-17",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2026-123903",
    "dueDate": "2026-12-18",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-142119",
    "dueDate": "2026-12-18",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2022-0342",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2022-26771",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2022-32793",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2023-45648",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2024-37152",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2024-38474",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2025-29927",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2025-4388",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2025-4576",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2025-46337",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-120017",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-131524",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-142383",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-145705",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-41225",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-58072",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-58073",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-86934",
    "dueDate": "2026-12-19",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-133146",
    "dueDate": "2026-12-20",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-151754",
    "dueDate": "2026-12-20",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-154269",
    "dueDate": "2026-12-20",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-144435",
    "dueDate": "2026-12-23",
-   "diasRestantes": 6
+   "diasRestantes": 5
   },
   {
    "cveID": "CVE-2026-23871",
    "dueDate": "2026-12-23",
-   "diasRestantes": 6
+   "diasRestantes": 5
   },
   {
    "cveID": "CVE-2026-0342",
    "dueDate": "2026-12-24",
-   "diasRestantes": 7
+   "diasRestantes": 6
   }
  ]
 }
