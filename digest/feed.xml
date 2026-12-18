@@ -5,8 +5,92 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-17T21:46:56Z</updated>
+  <updated>2026-12-18T21:36:14Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Retirada: CVE-2026-80326</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-80326"/>
+    <id>tag:eduolihez.github.io,2026:kev/removed/CVE-2026-80326/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Retirada del catálogo KEV</summary>
+  </entry>
+  <entry>
+    <title>Retirada: CVE-2026-80325</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325"/>
+    <id>tag:eduolihez.github.io,2026:kev/removed/CVE-2026-80325/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Retirada del catálogo KEV</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-155117 · Mitel MiCollab</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-155117"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-155117/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-155112 · Mitel MiCollab</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-155112"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-155112/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and av</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-155111 · Mitel MiCollab</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-155111"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-155111/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting i</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-152079 · Acronis Acronis Backup</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-152079"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-152079/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Acronis Backup plugin for cPanel &amp; WHM contains an OS command injection vulnerability that allows for local privilege escalation.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-152070 · Acronis Acronis Backup</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-152070"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-152070/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Acronis Backup plugin for cPanel &amp; WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-146888 · Mitel MiCollab</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146888"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-146888/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-146879 · Mitel MiCollab</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146879"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-146879/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of c</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-146868 · Mitel MiCollab and MiVoice</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146868"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-146868/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context </summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-146859 · Mitel MiCollab</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146859"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-146859/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the c</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-146857 · Mitel MiCollab</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146857"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-146857/2026-12-18T21:36:14Z</id>
+    <updated>2026-12-18T21:36:14Z</updated>
+    <summary>Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentialit</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-154269 · Drupal Core</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269"/>
@@ -272,89 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-145717/2026-12-10T02:24:26Z</id>
     <updated>2026-12-10T02:24:26Z</updated>
     <summary>F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-144435 · F5 AI Guardrails and Red Team</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-144435"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-144435/2026-12-10T02:24:26Z</id>
-    <updated>2026-12-10T02:24:26Z</updated>
-    <summary>F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-142748 · Microsoft .NET Framework</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-142748/2026-12-10T02:24:26Z</id>
-    <updated>2026-12-10T02:24:26Z</updated>
-    <summary>Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-131530 · Cisco Secure Email Gateway</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-131530"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-131530/2026-12-10T02:24:26Z</id>
-    <updated>2026-12-10T02:24:26Z</updated>
-    <summary>Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.</summary>
-  </entry>
-  <entry>
-    <title>Modificada: CVE-2026-72898 · Metabase Metabase</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-72898"/>
-    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2026-72898/2026-12-08T23:06:35Z</id>
-    <updated>2026-12-08T23:06:35Z</updated>
-    <summary>Cambios: uso en ransomware</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-145693 · Microsoft Exchange Server</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-145693/2026-12-07T22:29:19Z</id>
-    <updated>2026-12-07T22:29:19Z</updated>
-    <summary>Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-80326 · Ping Identity PingIDM</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-80326"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-80326/2026-12-04T22:19:05Z</id>
-    <updated>2026-12-04T22:19:05Z</updated>
-    <summary>Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-80325 · Ping Identity PingIDM</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-80325/2026-12-04T22:19:05Z</id>
-    <updated>2026-12-04T22:19:05Z</updated>
-    <summary>Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-139934 · Microsoft Azure API Management (APIM)</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-139934"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-139934/2026-12-04T22:19:05Z</id>
-    <updated>2026-12-04T22:19:05Z</updated>
-    <summary>Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-87887 · Acronis Acronis Backup</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-87887"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-87887/2026-12-04T03:54:10Z</id>
-    <updated>2026-12-04T03:54:10Z</updated>
-    <summary>Acronis Backup plugin for cPanel &amp; WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-61500 · Rejetto HTTP File Server (HFS)</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-61500"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-61500/2026-12-01T05:30:57Z</id>
-    <updated>2026-12-01T05:30:57Z</updated>
-    <summary>Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-125160 · TYPO3 TYPO3 CMS</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-125160"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-125160/2026-12-01T05:30:57Z</id>
-    <updated>2026-12-01T05:30:57Z</updated>
-    <summary>TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-136716 · Drupal Core</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-136716"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-136716/2026-11-28T01:05:44Z</id>
-    <updated>2026-11-28T01:05:44Z</updated>
-    <summary>Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.</summary>
   </entry>
 </feed>
