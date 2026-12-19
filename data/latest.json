@@ -4,9 +4,9 @@
  "generatedAt": "2026-12-18T21:36Z",
  "catalogVersion": "2026.12.18",
  "dateReleased": "2026-12-18T19:46:51.5617Z",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "totalTracked": 1861,
- "newToday": 10,
+ "newToday": 0,
  "recentAdditions": [
   {
    "cveID": "CVE-2026-152070",
@@ -1332,195 +1332,170 @@
    "cvssVersion": "3.1",
    "epss": 0.00598,
    "epssPercentile": 0.4875
-  },
-  {
-   "cveID": "CVE-2026-119977",
-   "vendorProject": "WordPress",
-   "product": "WordPress Core",
-   "vulnerabilityName": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-   "dateAdded": "2026-11-03",
-   "dueDate": "2026-11-06",
-   "shortDescription": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades.",
-   "knownRansomware": false,
-   "cvss": 8.1,
-   "cvssSeverity": "High",
-   "cvssVersion": "3.1",
-   "epss": 0.006,
-   "epssPercentile": 0.48751
   }
  ],
  "ransomwareTracked": 366,
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2026-123903",
-   "dueDate": "2026-12-18",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-142119",
-   "dueDate": "2026-12-18",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2022-0342",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2022-26771",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2022-32793",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2023-45648",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2024-37152",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2024-38474",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2025-29927",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2025-4388",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2025-4576",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2025-46337",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-120017",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-131524",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-142383",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-145705",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-41225",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-58072",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-58073",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-86934",
    "dueDate": "2026-12-19",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-133146",
    "dueDate": "2026-12-20",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-151754",
    "dueDate": "2026-12-20",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-154269",
    "dueDate": "2026-12-20",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-146857",
    "dueDate": "2026-12-21",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-146859",
    "dueDate": "2026-12-21",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-146868",
    "dueDate": "2026-12-21",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-146879",
    "dueDate": "2026-12-21",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-146888",
    "dueDate": "2026-12-21",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-155111",
    "dueDate": "2026-12-21",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-155112",
    "dueDate": "2026-12-21",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-155117",
    "dueDate": "2026-12-21",
-   "diasRestantes": 3
+   "diasRestantes": 2
   },
   {
    "cveID": "CVE-2026-144435",
    "dueDate": "2026-12-23",
-   "diasRestantes": 5
+   "diasRestantes": 4
   },
   {
    "cveID": "CVE-2026-23871",
    "dueDate": "2026-12-23",
-   "diasRestantes": 5
+   "diasRestantes": 4
   },
   {
    "cveID": "CVE-2026-0342",
    "dueDate": "2026-12-24",
-   "diasRestantes": 6
+   "diasRestantes": 5
   }
  ]
 }
