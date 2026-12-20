@@ -4,7 +4,7 @@
  "generatedAt": "2026-12-18T21:36Z",
  "catalogVersion": "2026.12.18",
  "dateReleased": "2026-12-18T19:46:51.5617Z",
- "lastUpdated": "2026-12-19",
+ "lastUpdated": "2026-12-20",
  "totalTracked": 1861,
  "newToday": 0,
  "recentAdditions": [
@@ -1317,185 +1317,80 @@
    "cvss": 7.5,
    "cvssSeverity": "High",
    "cvssVersion": "3.1"
-  },
-  {
-   "cveID": "CVE-2024-27834",
-   "vendorProject": "Apple",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Apple Multiple Products Improper Authentication Vulnerability",
-   "dateAdded": "2026-11-04",
-   "dueDate": "2026-11-18",
-   "shortDescription": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
-   "knownRansomware": false,
-   "cvss": 5.5,
-   "cvssSeverity": "Medium",
-   "cvssVersion": "3.1",
-   "epss": 0.00598,
-   "epssPercentile": 0.4875
   }
  ],
  "ransomwareTracked": 366,
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2022-0342",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2022-26771",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2022-32793",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2023-45648",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2024-37152",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2024-38474",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2025-29927",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2025-4388",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2025-4576",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2025-46337",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-120017",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-131524",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-142383",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-145705",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-41225",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-58072",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-58073",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-86934",
-   "dueDate": "2026-12-19",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2026-133146",
    "dueDate": "2026-12-20",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-151754",
    "dueDate": "2026-12-20",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-154269",
    "dueDate": "2026-12-20",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-146857",
    "dueDate": "2026-12-21",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-146859",
    "dueDate": "2026-12-21",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-146868",
    "dueDate": "2026-12-21",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-146879",
    "dueDate": "2026-12-21",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-146888",
    "dueDate": "2026-12-21",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-155111",
    "dueDate": "2026-12-21",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-155112",
    "dueDate": "2026-12-21",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-155117",
    "dueDate": "2026-12-21",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-144435",
    "dueDate": "2026-12-23",
-   "diasRestantes": 4
+   "diasRestantes": 3
   },
   {
    "cveID": "CVE-2026-23871",
    "dueDate": "2026-12-23",
-   "diasRestantes": 4
+   "diasRestantes": 3
   },
   {
    "cveID": "CVE-2026-0342",
    "dueDate": "2026-12-24",
-   "diasRestantes": 5
+   "diasRestantes": 4
   }
  ]
 }
