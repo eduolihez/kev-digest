@@ -4,7 +4,7 @@
  "generatedAt": "2026-12-18T21:36Z",
  "catalogVersion": "2026.12.18",
  "dateReleased": "2026-12-18T19:46:51.5617Z",
- "lastUpdated": "2026-12-21",
+ "lastUpdated": "2026-12-22",
  "totalTracked": 1861,
  "newToday": 0,
  "recentAdditions": [
@@ -1304,78 +1304,25 @@
    "cvssVersion": "3.1",
    "epss": 0.00396,
    "epssPercentile": 0.34123
-  },
-  {
-   "cveID": "CVE-2026-19868",
-   "vendorProject": "SonicWall",
-   "product": "SonicOS SSLVPN",
-   "vulnerabilityName": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-   "dateAdded": "2026-11-06",
-   "dueDate": "2026-11-20",
-   "shortDescription": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
-   "knownRansomware": false,
-   "cvss": 7.5,
-   "cvssSeverity": "High",
-   "cvssVersion": "3.1"
   }
  ],
  "ransomwareTracked": 366,
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2026-146857",
-   "dueDate": "2026-12-21",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-146859",
-   "dueDate": "2026-12-21",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-146868",
-   "dueDate": "2026-12-21",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-146879",
-   "dueDate": "2026-12-21",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-146888",
-   "dueDate": "2026-12-21",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-155111",
-   "dueDate": "2026-12-21",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-155112",
-   "dueDate": "2026-12-21",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-155117",
-   "dueDate": "2026-12-21",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2026-144435",
    "dueDate": "2026-12-23",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-23871",
    "dueDate": "2026-12-23",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-0342",
    "dueDate": "2026-12-24",
-   "diasRestantes": 3
+   "diasRestantes": 2
   }
  ]
 }
