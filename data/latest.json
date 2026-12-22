@@ -1,13 +1,43 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-18T21:36Z",
- "catalogVersion": "2026.12.18",
- "dateReleased": "2026-12-18T19:46:51.5617Z",
+ "generatedAt": "2026-12-22T20:40Z",
+ "catalogVersion": "2026.12.22",
+ "dateReleased": "2026-12-22T17:44:22.387Z",
  "lastUpdated": "2026-12-22",
- "totalTracked": 1861,
- "newToday": 0,
+ "totalTracked": 1863,
+ "newToday": 2,
  "recentAdditions": [
+  {
+   "cveID": "CVE-2026-138442",
+   "vendorProject": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "dateAdded": "2026-12-22",
+   "dueDate": "2026-12-25",
+   "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+   "knownRansomware": false,
+   "cvss": 10.0,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.01582,
+   "epssPercentile": 0.7693
+  },
+  {
+   "cveID": "CVE-2026-145459",
+   "vendorProject": "Apple",
+   "product": "iOS and iPadOS",
+   "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "dateAdded": "2026-12-22",
+   "dueDate": "2026-12-25",
+   "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+   "knownRansomware": false,
+   "cvss": 7.0,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1",
+   "epss": 0.00355,
+   "epssPercentile": 0.30893
+  },
   {
    "cveID": "CVE-2026-152070",
    "vendorProject": "Acronis",
@@ -15,7 +45,7 @@
    "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
    "dateAdded": "2026-12-18",
    "dueDate": "2027-01-01",
-   "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+   "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
    "knownRansomware": false,
    "cvss": 8.8,
    "cvssSeverity": "High",
@@ -1323,6 +1353,16 @@
    "cveID": "CVE-2026-0342",
    "dueDate": "2026-12-24",
    "diasRestantes": 2
+  },
+  {
+   "cveID": "CVE-2026-138442",
+   "dueDate": "2026-12-25",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-145459",
+   "dueDate": "2026-12-25",
+   "diasRestantes": 3
   }
  ]
 }

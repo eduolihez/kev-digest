@@ -5,8 +5,162 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-18T21:36:14Z</updated>
+  <updated>2026-12-22T20:40:31Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Modificada: CVE-2026-48710 · Kludex Starlette</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-48710"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2026-48710/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: descripción</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2026-20122 · Cisco Catalyst SD-WAN Manager</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-20122"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2026-20122/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: producto</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2026-152070 · Acronis Acronis Backup</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-152070"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2026-152070/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: descripción</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2025-8876 · N-able N-central</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-8876"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2025-8876/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: producto, nombre, descripción</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2025-8875 · N-able N-central</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-8875"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2025-8875/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: producto, nombre, descripción</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2025-54236 · Adobe Commerce and Magento</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-54236"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2025-54236/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: nombre</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2025-29927 · Vercel Next.js</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-29927"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2025-29927/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: acción requerida</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2021-40438 · Apache Apache</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2021-40438"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2021-40438/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: descripción</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2021-36380 · Sunhillo SureLine</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2021-36380"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2021-36380/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: nombre</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2021-20038 · SonicWall SMA100 Appliances</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2021-20038"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2021-20038/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: producto, nombre, descripción</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2020-16013 · Google Chromium V8</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2020-16013"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2020-16013/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: nombre</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2018-7600 · Drupal Drupal core</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2018-7600"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2018-7600/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: producto, nombre, descripción</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2017-6744 · Cisco IOS Software</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2017-6744"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2017-6744/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: producto</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2017-12231 · Cisco IOS Software</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2017-12231"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2017-12231/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: producto</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2016-0189 · Microsoft Internet Explorer</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2016-0189"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2016-0189/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: descripción</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2014-2817 · Microsoft Internet Explorer</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2014-2817"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2014-2817/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: descripción</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2014-0502 · Adobe Flash Player</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2014-0502"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2014-0502/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: nombre</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2014-0497 · Adobe Flash Player</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2014-0497"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2014-0497/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: nombre</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2013-2094 · Linux Kernel</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2013-2094"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2013-2094/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: descripción</summary>
+  </entry>
+  <entry>
+    <title>Modificada: CVE-2010-2572 · Microsoft PowerPoint</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2010-2572"/>
+    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2010-2572/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Cambios: descripción</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-145459 · Apple iOS and iPadOS</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-145459"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-145459/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-138442 · ServiceNow ServiceNow AI Platform</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-138442"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-138442/2026-12-22T20:40:31Z</id>
+    <updated>2026-12-22T20:40:31Z</updated>
+    <summary>ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.</summary>
+  </entry>
   <entry>
     <title>Retirada: CVE-2026-80326</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-80326"/>
@@ -202,159 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-4123/2026-12-16T19:16:44Z</id>
     <updated>2026-12-16T19:16:44Z</updated>
     <summary>Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized re</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2025-29927 · Vercel Next.js</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-29927"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-29927/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2024-38474 · Apache HTTP Server</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-38474"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2024-38474/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2024-37152 · Argo Project Argo CD</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-37152"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2024-37152/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2024-3157 · Google Chromium</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-3157"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2024-3157/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2024-25608 · Liferay Portal and DXP</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-25608"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2024-25608/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2023-45648 · Apache Tomcat</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2023-45648"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2023-45648/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2022-32793 · Apple Multiple Products</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2022-32793"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2022-32793/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2022-26771 · Apple Multiple Products</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2022-26771"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2022-26771/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2022-0342 · Zyxel Multiple Firewalls</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2022-0342"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2022-0342/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.</summary>
-  </entry>
-  <entry>
-    <title>Modificada: CVE-2025-54309 · CrushFTP CrushFTP</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-54309"/>
-    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2025-54309/2026-12-16T08:22:12Z</id>
-    <updated>2026-12-16T08:22:12Z</updated>
-    <summary>Cambios: uso en ransomware</summary>
-  </entry>
-  <entry>
-    <title>Modificada: CVE-2023-20867 · VMware Tools</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2023-20867"/>
-    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2023-20867/2026-12-16T08:22:12Z</id>
-    <updated>2026-12-16T08:22:12Z</updated>
-    <summary>Cambios: uso en ransomware</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-142119 · ONLYOFFICE Workspace</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-142119"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-142119/2026-12-16T08:22:12Z</id>
-    <updated>2026-12-16T08:22:12Z</updated>
-    <summary>ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-123903 · Broadcom VMware vCenter Server</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-123903"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-123903/2026-12-16T08:22:12Z</id>
-    <updated>2026-12-16T08:22:12Z</updated>
-    <summary>Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-140097 · Vite Vite</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-140097"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-140097/2026-12-12T02:08:59Z</id>
-    <updated>2026-12-12T02:08:59Z</updated>
-    <summary>Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.</summary>
-  </entry>
-  <entry>
-    <title>Modificada: CVE-2026-142748 · Microsoft .NET Framework</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748"/>
-    <id>tag:eduolihez.github.io,2026:kev/modified/CVE-2026-142748/2026-12-11T08:53:54Z</id>
-    <updated>2026-12-11T08:53:54Z</updated>
-    <summary>Cambios: uso en ransomware</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-105519 · Microsoft Windows</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-105519"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-105519/2026-12-11T08:53:54Z</id>
-    <updated>2026-12-11T08:53:54Z</updated>
-    <summary>Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-147577 · Fortinet FortiAnalyzer and FortiManager</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-147577/2026-12-10T17:43:16Z</id>
-    <updated>2026-12-10T17:43:16Z</updated>
-    <summary>Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-136858 · JetBrains TeamCity</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-136858"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-136858/2026-12-10T17:43:16Z</id>
-    <updated>2026-12-10T17:43:16Z</updated>
-    <summary>JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-0342 · Palo Alto Networks PAN-OS</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-0342"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-0342/2026-12-10T17:43:16Z</id>
-    <updated>2026-12-10T17:43:16Z</updated>
-    <summary>Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-52910 · Linux Kernel</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-52910"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-52910/2026-12-10T02:24:26Z</id>
-    <updated>2026-12-10T02:24:26Z</updated>
-    <summary>Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-23871 · Meta Platforms WhatsApp</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-23871"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-23871/2026-12-10T02:24:26Z</id>
-    <updated>2026-12-10T02:24:26Z</updated>
-    <summary>Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-145717 · F5 BIG-IP APM</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-145717/2026-12-10T02:24:26Z</id>
-    <updated>2026-12-10T02:24:26Z</updated>
-    <summary>F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.</summary>
   </entry>
 </feed>
