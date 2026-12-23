@@ -1,13 +1,73 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-23T01:01Z",
- "catalogVersion": "2026.12.22",
- "dateReleased": "2026-12-22T17:44:22.387Z",
+ "generatedAt": "2026-12-23T18:39Z",
+ "catalogVersion": "2026.12.23",
+ "dateReleased": "2026-12-23T17:48:01.4745Z",
  "lastUpdated": "2026-12-23",
- "totalTracked": 1863,
- "newToday": 0,
+ "totalTracked": 1867,
+ "newToday": 4,
  "recentAdditions": [
+  {
+   "cveID": "CVE-2026-156442",
+   "vendorProject": "Quantum",
+   "product": "CatDV",
+   "vulnerabilityName": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "dateAdded": "2026-12-23",
+   "dueDate": "2026-12-26",
+   "shortDescription": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+   "knownRansomware": false,
+   "cvss": 7.7,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1",
+   "epss": 0.00457,
+   "epssPercentile": 0.41259
+  },
+  {
+   "cveID": "CVE-2026-156441",
+   "vendorProject": "Quantum",
+   "product": "CatDV",
+   "vulnerabilityName": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "dateAdded": "2026-12-23",
+   "dueDate": "2026-12-26",
+   "shortDescription": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+   "knownRansomware": false,
+   "cvss": 9.1,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.00817,
+   "epssPercentile": 0.59096
+  },
+  {
+   "cveID": "CVE-2026-125615",
+   "vendorProject": "Six Apart",
+   "product": "Movable Type",
+   "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-23",
+   "dueDate": "2026-12-26",
+   "shortDescription": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.0",
+   "epss": 0.26413,
+   "epssPercentile": 0.98109
+  },
+  {
+   "cveID": "CVE-2026-144980",
+   "vendorProject": "Six Apart",
+   "product": "Movable Type",
+   "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "dateAdded": "2026-12-23",
+   "dueDate": "2026-12-26",
+   "shortDescription": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+   "knownRansomware": false,
+   "cvss": 7.5,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.0",
+   "epss": 0.00759,
+   "epssPercentile": 0.5719
+  },
   {
    "cveID": "CVE-2026-138442",
    "vendorProject": "ServiceNow",
@@ -1363,6 +1423,26 @@
    "cveID": "CVE-2026-145459",
    "dueDate": "2026-12-25",
    "diasRestantes": 2
+  },
+  {
+   "cveID": "CVE-2026-125615",
+   "dueDate": "2026-12-26",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-144980",
+   "dueDate": "2026-12-26",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-156441",
+   "dueDate": "2026-12-26",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-156442",
+   "dueDate": "2026-12-26",
+   "diasRestantes": 3
   },
   {
    "cveID": "CVE-2024-25608",

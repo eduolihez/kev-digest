@@ -5,8 +5,36 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-22T20:40:31Z</updated>
+  <updated>2026-12-23T18:39:29Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-156442 · Quantum CatDV</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-156442"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-156442/2026-12-23T18:39:29Z</id>
+    <updated>2026-12-23T18:39:29Z</updated>
+    <summary>Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-156441 · Quantum CatDV</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-156441"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-156441/2026-12-23T18:39:29Z</id>
+    <updated>2026-12-23T18:39:29Z</updated>
+    <summary>Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-144980 · Six Apart Movable Type</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-144980"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-144980/2026-12-23T18:39:29Z</id>
+    <updated>2026-12-23T18:39:29Z</updated>
+    <summary>Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-125615 · Six Apart Movable Type</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-125615"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-125615/2026-12-23T18:39:29Z</id>
+    <updated>2026-12-23T18:39:29Z</updated>
+    <summary>Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.</summary>
+  </entry>
   <entry>
     <title>Modificada: CVE-2026-48710 · Kludex Starlette</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-48710"/>
@@ -328,33 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-54249/2026-12-16T19:16:44Z</id>
     <updated>2026-12-16T19:16:44Z</updated>
     <summary>Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2025-46337 · ADOdb ADOdb</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-46337"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-46337/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2025-4576 · Liferay Portal and DXP</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-4576"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-4576/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2025-4388 · Liferay Portal and DXP</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-4388"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-4388/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2025-4123 · Grafana Grafana</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-4123"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-4123/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized re</summary>
   </entry>
 </feed>
