@@ -30,9 +30,9 @@ cambiado. Sin intervención manual y sin servidor: todo ocurre en GitHub Actions
 | **Con uso conocido en ransomware** | 366 |
 | **Versión del catálogo** | 2026.12.23 |
 | **Publicado por CISA** | 2026-12-23T17:48:01.4745Z |
-| **Último cambio detectado** | 2026-12-23 18:39 UTC |
-| **Plazos que vencen en 7 días** | 13 |
-| **Último digest** | [`digest/2026-12-23.md`](digest/2026-12-23.md) |
+| **Último cambio detectado** | 2026-12-25 01:04 UTC |
+| **Plazos que vencen en 7 días** | 12 |
+| **Último digest** | [`digest/2026-12-25.md`](digest/2026-12-25.md) |
 
 <!-- KEV-STATS:END -->
 

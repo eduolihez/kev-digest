@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-23T18:39Z",
+ "generatedAt": "2026-12-25T01:04Z",
  "catalogVersion": "2026.12.23",
  "dateReleased": "2026-12-23T17:48:01.4745Z",
- "lastUpdated": "2026-12-24",
+ "lastUpdated": "2026-12-25",
  "totalTracked": 1867,
  "newToday": 0,
  "recentAdditions": [
@@ -1334,125 +1334,70 @@
    "cvss": 8.8,
    "cvssSeverity": "High",
    "cvssVersion": "3.1"
-  },
-  {
-   "cveID": "CVE-2026-102895",
-   "vendorProject": "GPUStack",
-   "product": "GPUStack",
-   "vulnerabilityName": "GPUStack Improper Authentication Vulnerability",
-   "dateAdded": "2026-11-09",
-   "dueDate": "2026-11-12",
-   "shortDescription": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.",
-   "knownRansomware": false,
-   "cvss": 9.8,
-   "cvssSeverity": "Critical",
-   "cvssVersion": "3.1",
-   "epss": 0.00331,
-   "epssPercentile": 0.2646
-  },
-  {
-   "cveID": "CVE-2026-123158",
-   "vendorProject": "OpenBSD",
-   "product": "OpenSSH",
-   "vulnerabilityName": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-   "dateAdded": "2026-11-09",
-   "dueDate": "2026-11-12",
-   "shortDescription": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
-   "knownRansomware": false,
-   "cvss": 8.1,
-   "cvssSeverity": "High",
-   "cvssVersion": "3.1",
-   "epss": 0.01014,
-   "epssPercentile": 0.63482
-  },
-  {
-   "cveID": "CVE-2026-116779",
-   "vendorProject": "SignalWire",
-   "product": "FreeSwitch",
-   "vulnerabilityName": "SignalWire FreeSwitch Code Injection Vulnerability",
-   "dateAdded": "2026-11-09",
-   "dueDate": "2026-11-12",
-   "shortDescription": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
-   "knownRansomware": false,
-   "cvss": 9.8,
-   "cvssSeverity": "Critical",
-   "cvssVersion": "3.1",
-   "epss": 0.01299,
-   "epssPercentile": 0.70632
-  },
-  {
-   "cveID": "CVE-2026-123218",
-   "vendorProject": "IBM",
-   "product": "Aspera Faspex",
-   "vulnerabilityName": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
-   "dateAdded": "2026-11-09",
-   "dueDate": "2026-11-12",
-   "shortDescription": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.",
-   "knownRansomware": false,
-   "cvss": 9.8,
-   "cvssSeverity": "Critical",
-   "cvssVersion": "3.1",
-   "epss": 0.00396,
-   "epssPercentile": 0.34123
   }
  ],
  "ransomwareTracked": 366,
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2026-0342",
-   "dueDate": "2026-12-24",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2026-138442",
    "dueDate": "2026-12-25",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-145459",
    "dueDate": "2026-12-25",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-125615",
    "dueDate": "2026-12-26",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-144980",
    "dueDate": "2026-12-26",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-156441",
    "dueDate": "2026-12-26",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2026-156442",
    "dueDate": "2026-12-26",
-   "diasRestantes": 2
+   "diasRestantes": 1
   },
   {
    "cveID": "CVE-2024-25608",
    "dueDate": "2026-12-30",
-   "diasRestantes": 6
+   "diasRestantes": 5
   },
   {
    "cveID": "CVE-2024-3157",
    "dueDate": "2026-12-30",
-   "diasRestantes": 6
+   "diasRestantes": 5
   },
   {
    "cveID": "CVE-2025-4123",
    "dueDate": "2026-12-30",
-   "diasRestantes": 6
+   "diasRestantes": 5
   },
   {
    "cveID": "CVE-2025-54249",
    "dueDate": "2026-12-30",
-   "diasRestantes": 6
+   "diasRestantes": 5
+  },
+  {
+   "cveID": "CVE-2026-152070",
+   "dueDate": "2027-01-01",
+   "diasRestantes": 7
+  },
+  {
+   "cveID": "CVE-2026-152079",
+   "dueDate": "2027-01-01",
+   "diasRestantes": 7
   }
  ]
 }
