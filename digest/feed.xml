@@ -5,8 +5,29 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-23T18:39:29Z</updated>
+  <updated>2026-12-28T21:58:31Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-155261 · Rocket Software Rocket Terminal Emulator</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-155261"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-155261/2026-12-28T21:58:31Z</id>
+    <updated>2026-12-28T21:58:31Z</updated>
+    <summary>Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-152654 · SonicWall SMA1000 Appliances</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-152654"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-152654/2026-12-28T21:58:31Z</id>
+    <updated>2026-12-28T21:58:31Z</updated>
+    <summary>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-139968 · Six Apart Movable Type</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-139968"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-139968/2026-12-28T21:58:31Z</id>
+    <updated>2026-12-28T21:58:31Z</updated>
+    <summary>Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-156442 · Quantum CatDV</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-156442"/>
@@ -335,26 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-142383/2026-12-16T19:16:44Z</id>
     <updated>2026-12-16T19:16:44Z</updated>
     <summary>Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-131524 · Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-131524"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-131524/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-120017 · SAP NetWeaver AS ABAP and ABAP Platform</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-120017"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-120017/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2025-54249 · Adobe Experience Manager</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-54249"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2025-54249/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access</summary>
   </entry>
 </feed>
