@@ -1,13 +1,68 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-28T21:58Z",
- "catalogVersion": "2026.12.28",
- "dateReleased": "2026-12-28T18:50:03.3861Z",
+ "generatedAt": "2026-12-29T21:43Z",
+ "catalogVersion": "2026.12.29",
+ "dateReleased": "2026-12-29T17:48:43.0698Z",
  "lastUpdated": "2026-12-29",
- "totalTracked": 1870,
- "newToday": 0,
+ "totalTracked": 1874,
+ "newToday": 4,
  "recentAdditions": [
+  {
+   "cveID": "CVE-2026-161211",
+   "vendorProject": "Validator",
+   "product": "Nu.Validator",
+   "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.02955,
+   "epssPercentile": 0.87987
+  },
+  {
+   "cveID": "CVE-2026-52728",
+   "vendorProject": "pluginsGLPI",
+   "product": "GenericObject",
+   "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "shortDescription": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+   "knownRansomware": false,
+   "cvss": 7.2,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1",
+   "epss": 0.00685,
+   "epssPercentile": 0.54233
+  },
+  {
+   "cveID": "CVE-2020-15175",
+   "vendorProject": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "shortDescription": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+   "knownRansomware": false,
+   "cvss": 7.4,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1",
+   "epss": 0.69859,
+   "epssPercentile": 0.99401
+  },
+  {
+   "cveID": "CVE-2026-149358",
+   "vendorProject": "CAREL",
+   "product": "boss Supervisors",
+   "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+   "knownRansomware": false
+  },
   {
    "cveID": "CVE-2026-152654",
    "vendorProject": "SonicWall",
@@ -1310,12 +1365,32 @@
    "diasRestantes": 2
   },
   {
+   "cveID": "CVE-2020-15175",
+   "dueDate": "2027-01-01",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-149358",
+   "dueDate": "2027-01-01",
+   "diasRestantes": 3
+  },
+  {
    "cveID": "CVE-2026-152070",
    "dueDate": "2027-01-01",
    "diasRestantes": 3
   },
   {
    "cveID": "CVE-2026-152079",
+   "dueDate": "2027-01-01",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-161211",
+   "dueDate": "2027-01-01",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-52728",
    "dueDate": "2027-01-01",
    "diasRestantes": 3
   }

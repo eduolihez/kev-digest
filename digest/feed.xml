@@ -5,8 +5,36 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-28T21:58:31Z</updated>
+  <updated>2026-12-29T21:43:58Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-52728 · pluginsGLPI GenericObject</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-52728"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-52728/2026-12-29T21:43:58Z</id>
+    <updated>2026-12-29T21:43:58Z</updated>
+    <summary>pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achiev</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-161211 · Validator Nu.Validator</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-161211"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-161211/2026-12-29T21:43:58Z</id>
+    <updated>2026-12-29T21:43:58Z</updated>
+    <summary>Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-149358 · CAREL boss Supervisors</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-149358"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-149358/2026-12-29T21:43:58Z</id>
+    <updated>2026-12-29T21:43:58Z</updated>
+    <summary>CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigera</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2020-15175 · GLPI Project / Teclib GLPI</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2020-15175"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2020-15175/2026-12-29T21:43:58Z</id>
+    <updated>2026-12-29T21:43:58Z</updated>
+    <summary>Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-155261 · Rocket Software Rocket Terminal Emulator</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-155261"/>
@@ -328,33 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-86934/2026-12-16T19:16:44Z</id>
     <updated>2026-12-16T19:16:44Z</updated>
     <summary>Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-58073 · Veeam Service Provider Console</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58073"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-58073/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-58072 · Veeam Service Provider Console</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58072"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-58072/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-41225 · F5 BIG-IP</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-41225"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-41225/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-142383 · Fortinet FortiWeb</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-142383"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-142383/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.</summary>
   </entry>
 </feed>
