@@ -1,13 +1,130 @@
 {
  "schema": 1,
  "source": "https://github.com/eduolihez/kev-digest",
- "generatedAt": "2026-12-29T21:43Z",
- "catalogVersion": "2026.12.29",
- "dateReleased": "2026-12-29T17:48:43.0698Z",
+ "generatedAt": "2026-12-30T21:02Z",
+ "catalogVersion": "2026.12.30",
+ "dateReleased": "2026-12-30T15:51:05.4745Z",
  "lastUpdated": "2026-12-30",
- "totalTracked": 1874,
- "newToday": 0,
+ "totalTracked": 1882,
+ "newToday": 8,
  "recentAdditions": [
+  {
+   "cveID": "CVE-2026-107105",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "vulnerabilityName": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "shortDescription": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+   "knownRansomware": false,
+   "cvss": 9.1,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.00798,
+   "epssPercentile": 0.58412
+  },
+  {
+   "cveID": "CVE-2026-149566",
+   "vendorProject": "Broadcom",
+   "product": "VMware vCenter",
+   "vulnerabilityName": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "shortDescription": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+   "knownRansomware": false,
+   "cvss": 7.2,
+   "cvssSeverity": "High",
+   "cvssVersion": "3.1",
+   "epss": 0.01263,
+   "epssPercentile": 0.71444
+  },
+  {
+   "cveID": "CVE-2026-13403",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "vulnerabilityName": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "shortDescription": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.00679,
+   "epssPercentile": 0.54019
+  },
+  {
+   "cveID": "CVE-2026-107101",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "vulnerabilityName": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "shortDescription": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+   "knownRansomware": false,
+   "cvss": 10.0,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.00808,
+   "epssPercentile": 0.58717
+  },
+  {
+   "cveID": "CVE-2026-94182",
+   "vendorProject": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "vulnerabilityName": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "shortDescription": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.0076,
+   "epssPercentile": 0.5711
+  },
+  {
+   "cveID": "CVE-2026-160616",
+   "vendorProject": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "vulnerabilityName": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-13",
+   "shortDescription": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+   "knownRansomware": false,
+   "epss": 0.0054,
+   "epssPercentile": 0.46749
+  },
+  {
+   "cveID": "CVE-2026-160618",
+   "vendorProject": "PaperCut",
+   "product": "NG/MF",
+   "vulnerabilityName": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-13",
+   "shortDescription": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+   "knownRansomware": false,
+   "cvss": 4.9,
+   "cvssSeverity": "Medium",
+   "cvssVersion": "3.1",
+   "epss": 0.00613,
+   "epssPercentile": 0.5077
+  },
+  {
+   "cveID": "CVE-2026-160619",
+   "vendorProject": "PaperCut",
+   "product": "MF",
+   "vulnerabilityName": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "shortDescription": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+   "knownRansomware": false,
+   "cvss": 9.8,
+   "cvssSeverity": "Critical",
+   "cvssVersion": "3.1",
+   "epss": 0.01479,
+   "epssPercentile": 0.75516
+  },
   {
    "cveID": "CVE-2026-161211",
    "vendorProject": "Validator",
@@ -1393,6 +1510,36 @@
    "cveID": "CVE-2026-52728",
    "dueDate": "2027-01-01",
    "diasRestantes": 2
+  },
+  {
+   "cveID": "CVE-2026-107101",
+   "dueDate": "2027-01-02",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-107105",
+   "dueDate": "2027-01-02",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-13403",
+   "dueDate": "2027-01-02",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-149566",
+   "dueDate": "2027-01-02",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-160619",
+   "dueDate": "2027-01-02",
+   "diasRestantes": 3
+  },
+  {
+   "cveID": "CVE-2026-94182",
+   "dueDate": "2027-01-02",
+   "diasRestantes": 3
   }
  ]
 }

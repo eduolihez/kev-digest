@@ -26,13 +26,13 @@ cambiado. Sin intervención manual y sin servidor: todo ocurre en GitHub Actions
 
 | | |
 |---|---|
-| **CVEs en seguimiento** | 1874 |
+| **CVEs en seguimiento** | 1882 |
 | **Con uso conocido en ransomware** | 366 |
-| **Versión del catálogo** | 2026.12.29 |
-| **Publicado por CISA** | 2026-12-29T17:48:43.0698Z |
-| **Último cambio detectado** | 2026-12-29 21:43 UTC |
-| **Plazos que vencen en 7 días** | 13 |
-| **Último digest** | [`digest/2026-12-29.md`](digest/2026-12-29.md) |
+| **Versión del catálogo** | 2026.12.30 |
+| **Publicado por CISA** | 2026-12-30T15:51:05.4745Z |
+| **Último cambio detectado** | 2026-12-30 21:02 UTC |
+| **Plazos que vencen en 7 días** | 19 |
+| **Último digest** | [`digest/2026-12-30.md`](digest/2026-12-30.md) |
 
 <!-- KEV-STATS:END -->
 

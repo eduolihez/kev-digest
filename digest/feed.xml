@@ -5,8 +5,64 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-29T21:43:58Z</updated>
+  <updated>2026-12-30T21:02:55Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-94182 · PaperCut PaperCut NG/MF</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-94182"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-94182/2026-12-30T21:02:55Z</id>
+    <updated>2026-12-30T21:02:55Z</updated>
+    <summary>PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-160619 · PaperCut MF</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-160619"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-160619/2026-12-30T21:02:55Z</id>
+    <updated>2026-12-30T21:02:55Z</updated>
+    <summary>PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-160618 · PaperCut NG/MF</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-160618"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-160618/2026-12-30T21:02:55Z</id>
+    <updated>2026-12-30T21:02:55Z</updated>
+    <summary>PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-160616 · PaperCut PaperCut NG/MF</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-160616"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-160616/2026-12-30T21:02:55Z</id>
+    <updated>2026-12-30T21:02:55Z</updated>
+    <summary>PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-149566 · Broadcom VMware vCenter</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-149566"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-149566/2026-12-30T21:02:55Z</id>
+    <updated>2026-12-30T21:02:55Z</updated>
+    <summary>Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-13403 · Trellix Trellix HX Console</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-13403"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-13403/2026-12-30T21:02:55Z</id>
+    <updated>2026-12-30T21:02:55Z</updated>
+    <summary>Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-107105 · Trellix Trellix HX Console</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-107105"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-107105/2026-12-30T21:02:55Z</id>
+    <updated>2026-12-30T21:02:55Z</updated>
+    <summary>Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13</summary>
+  </entry>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-107101 · Trellix Trellix HX Console</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-107101"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-107101/2026-12-30T21:02:55Z</id>
+    <updated>2026-12-30T21:02:55Z</updated>
+    <summary>Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-52728 · pluginsGLPI GenericObject</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-52728"/>
@@ -300,61 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-146879/2026-12-18T21:36:14Z</id>
     <updated>2026-12-18T21:36:14Z</updated>
     <summary>Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of c</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-146868 · Mitel MiCollab and MiVoice</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146868"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-146868/2026-12-18T21:36:14Z</id>
-    <updated>2026-12-18T21:36:14Z</updated>
-    <summary>Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context </summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-146859 · Mitel MiCollab</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146859"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-146859/2026-12-18T21:36:14Z</id>
-    <updated>2026-12-18T21:36:14Z</updated>
-    <summary>Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the c</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-146857 · Mitel MiCollab</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146857"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-146857/2026-12-18T21:36:14Z</id>
-    <updated>2026-12-18T21:36:14Z</updated>
-    <summary>Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentialit</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-154269 · Drupal Core</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-154269/2026-12-17T21:46:56Z</id>
-    <updated>2026-12-17T21:46:56Z</updated>
-    <summary>Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-151754 · Barracuda Networks Email Security Gateway (ESG)</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-151754"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-151754/2026-12-17T21:46:56Z</id>
-    <updated>2026-12-17T21:46:56Z</updated>
-    <summary>Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-133146 · Ping Identity PingAM</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133146"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-133146/2026-12-17T21:46:56Z</id>
-    <updated>2026-12-17T21:46:56Z</updated>
-    <summary>Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-145705 · Microsoft Windows</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-145705"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-145705/2026-12-17T01:42:16Z</id>
-    <updated>2026-12-17T01:42:16Z</updated>
-    <summary>Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-86934 · Claris FileMaker Server</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-86934"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-86934/2026-12-16T19:16:44Z</id>
-    <updated>2026-12-16T19:16:44Z</updated>
-    <summary>Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.</summary>
   </entry>
 </feed>
