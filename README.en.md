@@ -27,13 +27,13 @@ Actions.
 
 | | |
 |---|---|
-| **CVEs tracked** | 1882 |
+| **CVEs tracked** | 1883 |
 | **Known ransomware use** | 366 |
-| **Catalog version** | 2026.12.30 |
-| **Published by CISA** | 2026-12-30T15:51:05.4745Z |
-| **Last change detected** | 2026-12-30 21:02 UTC |
-| **Deadlines within 7 days** | 19 |
-| **Latest digest** | [`digest/2026-12-30.md`](digest/2026-12-30.md) |
+| **Catalog version** | 2026.12.31 |
+| **Published by CISA** | 2026-12-31T16:00:17.7836Z |
+| **Last change detected** | 2026-12-31 21:12 UTC |
+| **Deadlines within 7 days** | 16 |
+| **Latest digest** | [`digest/2026-12-31.md`](digest/2026-12-31.md) |
 
 <!-- KEV-STATS:END -->
 

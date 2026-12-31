@@ -5,8 +5,15 @@
   <link href="https://github.com/eduolihez/kev-digest"/>
   <link rel="self" href="https://raw.githubusercontent.com/eduolihez/kev-digest/main/digest/feed.xml"/>
   <id>https://github.com/eduolihez/kev-digest</id>
-  <updated>2026-12-30T21:02:55Z</updated>
+  <updated>2026-12-31T21:12:00Z</updated>
   <author><name>kev-digest</name></author>
+  <entry>
+    <title>Nueva en KEV: CVE-2026-160777 · Halo Service Solutions HaloPSA</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-160777"/>
+    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-160777/2026-12-31T21:12:00Z</id>
+    <updated>2026-12-31T21:12:00Z</updated>
+    <summary>Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, a</summary>
+  </entry>
   <entry>
     <title>Nueva en KEV: CVE-2026-94182 · PaperCut PaperCut NG/MF</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-94182"/>
@@ -349,12 +356,5 @@
     <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-146888/2026-12-18T21:36:14Z</id>
     <updated>2026-12-18T21:36:14Z</updated>
     <summary>Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.</summary>
-  </entry>
-  <entry>
-    <title>Nueva en KEV: CVE-2026-146879 · Mitel MiCollab</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146879"/>
-    <id>tag:eduolihez.github.io,2026:kev/new/CVE-2026-146879/2026-12-18T21:36:14Z</id>
-    <updated>2026-12-18T21:36:14Z</updated>
-    <summary>Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of c</summary>
   </entry>
 </feed>
