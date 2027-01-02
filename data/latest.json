@@ -4,7 +4,7 @@
  "generatedAt": "2026-12-31T21:12Z",
  "catalogVersion": "2026.12.31",
  "dateReleased": "2026-12-31T16:00:17.7836Z",
- "lastUpdated": "2027-01-01",
+ "lastUpdated": "2027-01-02",
  "totalTracked": 1883,
  "newToday": 0,
  "recentAdditions": [
@@ -1441,90 +1441,45 @@
    "cvssVersion": "3.1",
    "epss": 0.01128,
    "epssPercentile": 0.67007
-  },
-  {
-   "cveID": "CVE-2026-115731",
-   "vendorProject": "Perforce",
-   "product": "Puppet Enterprise",
-   "vulnerabilityName": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-   "dateAdded": "2026-11-17",
-   "dueDate": "2026-12-01",
-   "shortDescription": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without strong verification, an unauthenticated network attacker can obtain a valid certificate and exploit the vulnerability.",
-   "knownRansomware": false,
-   "cvss": 9.9,
-   "cvssSeverity": "Critical",
-   "cvssVersion": "3.1",
-   "epss": 0.00366,
-   "epssPercentile": 0.30882
   }
  ],
  "ransomwareTracked": 366,
  "watchlistHits": [],
  "dueSoon": [
   {
-   "cveID": "CVE-2020-15175",
-   "dueDate": "2027-01-01",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-149358",
-   "dueDate": "2027-01-01",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-152070",
-   "dueDate": "2027-01-01",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-152079",
-   "dueDate": "2027-01-01",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-161211",
-   "dueDate": "2027-01-01",
-   "diasRestantes": 0
-  },
-  {
-   "cveID": "CVE-2026-52728",
-   "dueDate": "2027-01-01",
-   "diasRestantes": 0
-  },
-  {
    "cveID": "CVE-2026-107101",
    "dueDate": "2027-01-02",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-107105",
    "dueDate": "2027-01-02",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-13403",
    "dueDate": "2027-01-02",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-149566",
    "dueDate": "2027-01-02",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-160619",
    "dueDate": "2027-01-02",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-94182",
    "dueDate": "2027-01-02",
-   "diasRestantes": 1
+   "diasRestantes": 0
   },
   {
    "cveID": "CVE-2026-160777",
    "dueDate": "2027-01-03",
-   "diasRestantes": 2
+   "diasRestantes": 1
   }
  ]
 }
